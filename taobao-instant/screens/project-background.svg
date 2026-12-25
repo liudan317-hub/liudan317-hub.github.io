@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 1920 1080" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-rendering="geometricPrecision">
+<title>淘宝小时达 · 背景</title>
+<rect width="1920" height="1080"/>
+
+<defs>
+  <linearGradient id="shade" x2="0" y2="1">
+    <stop stop-color="#080808"/><stop offset="1" stop-color="#000"/>
+  </linearGradient>
+  <radialGradient id="light">
+    <stop stop-color="#323232"/><stop offset=".35" stop-color="#2a2a2a"/>
+    <stop offset=".7" stop-color="#151515" stop-opacity=".73"/><stop offset="1" stop-color="#080808" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect y="123" width="1920" height="425" fill="url(#shade)"/>
+<ellipse cx="1582" cy="180" rx="710" ry="355" fill="url(#light)"/>
+<ellipse cx="1740" cy="270" rx="473" ry="307" fill="url(#light)" opacity=".41"/>
+
+<defs>
+  <linearGradient id="peach">
+    <stop stop-color="#fbd5c8"/><stop offset=".21" stop-color="#ffb9a4"/>
+    <stop offset=".39" stop-color="#ffb6a4"/><stop offset=".44" stop-color="#ff8d5a"/>
+    <stop offset=".59" stop-color="#ffac79"/><stop offset=".78" stop-color="#ffbc91"/>
+    <stop offset="1" stop-color="#ffc599"/>
+  </linearGradient>
+  <linearGradient id="fold" x2="1" y2=".3">
+    <stop stop-color="#ffe6da"/><stop offset=".58" stop-color="#ff7464"/>
+    <stop offset=".85" stop-color="#ff9480"/><stop offset="1" stop-color="#ffab92" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="shine" x2="0" y2="1">
+    <stop stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#ff8c40" stop-opacity=".09"/>
+  </linearGradient>
+  <filter id="silk" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="11"/></filter>
+  <filter id="thread" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.7"/></filter>
+  <clipPath id="band"><path d="M0 0H1920V123H0Z"/></clipPath>
+  <g id="pointer" fill="#b3b3b3">
+    <path d="M0 0H57" stroke="#b3b3b3" stroke-width="2" stroke-dasharray="2 4"/>
+    <path d="M60 -5L69.5 0L60 5Z"/>
+  </g>
+</defs>
+<g clip-path="url(#band)">
+  <rect width="1920" height="123" fill="url(#peach)"/>
+  <rect width="1920" height="123" fill="url(#shine)"/>
+  <path d="M-5 -20C164 -4 378 39 553 47Q729 60 825 198H-5Z" fill="url(#fold)" filter="url(#silk)"/>
+  <path d="M-38 -20C58 -4 190 12 246 31S319 103 361 165H202L-40 72Z" fill="#f7e6e0" filter="url(#silk)"/>
+  <path d="M70 -6Q177 9 296 31Q337 40 382 79Q319 35 236 25Z" fill="#ff7b6c" opacity=".83" filter="url(#thread)"/>
+  <path d="M236 16Q337 39 355 86T490 160H373Q306 45 236 16Z" fill="#ff6f5d" opacity=".46" filter="url(#silk)"/>
+  <path d="M345 21Q426 89 610 116L683 154Q497 141 345 21Z" fill="#ffd79f" opacity=".84" filter="url(#silk)"/>
+  <path d="M-10 74Q90 109 177 133" stroke="#fff" stroke-width="3.8" opacity=".89" fill="none"/>
+  <path d="M-10 80Q70 106 162 134" stroke="#ff776b" stroke-width="2.2" opacity=".82" fill="none"/>
+</g>
+<text x="59" y="77" text-anchor="start" fill="#070707" font-size="40" font-weight="650" textLength="82" lengthAdjust="spacingAndGlyphs">背景</text>
+<g transform="rotate(90)" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#b2b2b2">
+<text x="152" y="-30">ALIBABA</text><text x="152" y="-15">AIGC Pet Design</text>
+<text x="513" y="-17" font-size="24" textLength="87" lengthAdjust="spacingAndGlyphs">.Design</text>
+<text x="1037" y="-15">2024</text></g>
+<text x="113" y="328" text-anchor="start" fill="#b3b3b3" font-size="28" font-weight="500" textLength="112" lengthAdjust="spacingAndGlyphs">平台背景</text><use href="#pointer" x="239" y="318"/>
+<text x="113" y="472" text-anchor="start" fill="#b3b3b3" font-size="28" font-weight="500" textLength="112" lengthAdjust="spacingAndGlyphs">业务目标</text><use href="#pointer" x="239" y="462"/>
+<text x="113" y="625" text-anchor="start" fill="#b3b3b3" font-size="28" font-weight="500" textLength="112" lengthAdjust="spacingAndGlyphs">业务策略</text><use href="#pointer" x="239" y="615"/>
+<text x="113" y="829" text-anchor="start" fill="#b3b3b3" font-size="28" font-weight="500" textLength="112" lengthAdjust="spacingAndGlyphs">场景建设</text><use href="#pointer" x="239" y="819"/>
+<rect x="345.5" y="265.5" width="1479" height="105" rx="20" fill="#fff" fill-opacity=".10" stroke="#fff" stroke-opacity=".2"/>
+<text x="1064" y="329" text-anchor="middle" fill="#fff" font-size="30" font-weight="400" textLength="1073" lengthAdjust="spacingAndGlyphs">引入“饿了么”来淘开店，旨在为淘宝用户提供新的购物服务，丰富近场的购物场景</text>
+<rect x="341" y="400" width="1488" height="123" rx="20" fill="#583117"/>
+<text x="1048" y="452" text-anchor="middle" fill="#fff" font-size="28" font-weight="400" textLength="896" lengthAdjust="spacingAndGlyphs">通过搭建基础链路、互动玩法、营销活动等场景和能力，撬动用户来访，</text>
+<text x="1048" y="492" text-anchor="middle" fill="#fff" font-size="28" font-weight="400" textLength="840" lengthAdjust="spacingAndGlyphs">有效组织和分发近场商家、权益、货品等服务，提升用户粘性与转化</text>
+<rect x="336" y="554" width="352" height="123" rx="20" fill="#583117"/><text x="512" y="629" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="204" lengthAdjust="spacingAndGlyphs">基础链路建设</text>
+<rect x="716" y="554" width="352" height="123" rx="20" fill="#583117"/><text x="892" y="629" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="204" lengthAdjust="spacingAndGlyphs">产品玩法建设</text>
+<rect x="1097" y="554" width="352" height="123" rx="20" fill="#583117"/><text x="1273" y="629" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="204" lengthAdjust="spacingAndGlyphs">营销场景建设</text>
+<rect x="1477" y="554" width="352" height="123" rx="20" fill="#583117"/><text x="1653" y="629" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="238" lengthAdjust="spacingAndGlyphs">新老客数据提升</text>
+<rect x="336" y="707" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="512" y="750" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="231" lengthAdjust="spacingAndGlyphs">首页、二级类目页、搜索</text>
+<rect x="336" y="786" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="512" y="829" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="189" lengthAdjust="spacingAndGlyphs">店铺链路、交易链路</text>
+<rect x="336" y="865" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="512" y="908" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="147" lengthAdjust="spacingAndGlyphs">淘鲜达双端融合</text>
+<rect x="716" y="707" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="892" y="750" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="336" lengthAdjust="spacingAndGlyphs">省钱包、购物金、每日红包、囤货卡</text>
+<rect x="716" y="786" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="892" y="829" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="218" lengthAdjust="spacingAndGlyphs">支付成功页、购后POP</text>
+<rect x="716" y="865" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="892" y="908" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="227" lengthAdjust="spacingAndGlyphs">夜间焕肤版、88VIP联合</text>
+<rect x="1097" y="707" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="1273" y="750" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="176" lengthAdjust="spacingAndGlyphs">下单返红包、1分领</text>
+<rect x="1097" y="786" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="1273" y="829" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="273" lengthAdjust="spacingAndGlyphs">首页大促会场入口、活动入口</text>
+<rect x="1097" y="865" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="1273" y="908" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="317" lengthAdjust="spacingAndGlyphs">618、双11、S级、A、B、C级活动</text>
+<rect x="1477" y="707" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="1653" y="750" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="126" lengthAdjust="spacingAndGlyphs">新人权益专项</text>
+<rect x="1477" y="786" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="1653" y="829" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="126" lengthAdjust="spacingAndGlyphs">首页老客复购</text>
+<rect x="1477" y="865" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.15"/><text x="1653" y="908" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="126" lengthAdjust="spacingAndGlyphs">店铺权益分发</text>
+</svg>

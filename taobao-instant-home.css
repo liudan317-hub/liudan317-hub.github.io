@@ -1,0 +1,104 @@
+/* The portfolio card and the case opening share the same artwork at every size. */
+.instant-poster {
+  --instant-backdrop: url("taobao-instant/cover/ember-smooth.webp");
+  position: relative;
+  isolation: isolate;
+  display: block;
+  container-type: inline-size;
+  width: 100%;
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(ellipse 22% 18% at 81% 9%, #21080070, transparent),
+    radial-gradient(ellipse 35% 25% at 80% 44%, #4110004a, transparent),
+    #100c10 var(--instant-backdrop) center / cover no-repeat;
+  font-family: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.home-page .projects #project-taobao-instant .taobao-instant-home-cover {
+  width: 100%; height: auto; min-height: 0; aspect-ratio: 16 / 9;
+  margin: 0; padding: 0; text-decoration: none;
+}
+.instant-poster .instant-display {
+  position: absolute; inset: 46% 0 auto; transform: translateY(-50%);
+  width: 100%; height: auto; display: block; pointer-events: none; overflow: visible;
+  opacity: .5;
+  font: 700 162px "Avenir Next Condensed", "Helvetica Neue", Arial, sans-serif; letter-spacing: -.006em;
+}
+.taobao-instant-home-cover .instant-display {
+  /* 288 units in the 1600-wide viewBox match the Pet Trip cover’s 18cqw. */
+  font: 750 288px Arial, sans-serif;
+  letter-spacing: -.045em;
+}
+.instant-display text { fill: url(#instant-lettering) currentColor; }
+.instant-poster .instant-hand {
+  display: block; position: absolute; z-index: 1;
+  height: 90.6%; width: auto; max-width: none; bottom: -.12%; left: 50%;
+  transform: translateX(-41.6%); transform-origin: 42% 100%; pointer-events: none;
+}
+
+/* The glass and the hand share the original 1254 × 1254 coordinate space. */
+.instant-poster .instant-hand { aspect-ratio: 1; }
+.instant-hand .instant-body, .instant-hand .instant-glass {
+  display: block; position: absolute; inset: 0; width: 100%; height: 100%;
+}
+.instant-hand .instant-glass {
+  container-type: inline-size;
+  --edge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1254 1254'%3E%3Cpath fill='white' d='M252 32 L589 31 C629 31 654 51 667 100 Q782 558 901 1024 C911 1066 897 1093 856 1097 L519 1125 Q456 1129 437 1056 Q316 583 197 104 C189 63 207 33 252 32Z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--edge) center / contain no-repeat;
+  mask: var(--edge) center / contain no-repeat;
+}
+.instant-glass .instant-screen {
+  display: block; position: absolute; transform-origin: 0 0;
+  left: calc(100% * 176 / 1254); top: calc(100% * 31 / 1254);
+  width: calc(100% * 502 / 1254); height: calc(100% * 1080 / 1254);
+  /* Project the whole UI including the tabs onto the four corners, clockwise
+     (176,31), (650,30), (918,1093), (454,1131). 100cqw tracks the hand at any scale. */
+  transform: perspective(100cqw) matrix3d(
+    0.977136696, -0.00206147, -0.08707519, 0,
+    0.257772491, 1.019963094, -0.001646816, 0,
+    0, 0, 1, 0,
+    0, 0, 0, 1
+  );
+}
+.instant-glass::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(72deg, #ffffff24, #ffffff05 35%, #ffffff17);
+}
+.instant-poster .instant-note {
+  position: absolute; right: 6.35%; top: 7.7%;
+  color: #fff; font-size: 1.08cqw; font-weight: 500; letter-spacing: .055em;
+  white-space: nowrap; line-height: 1.35;
+}
+.instant-poster .instant-note em { font-style: normal; color: #ffb47c; }
+.instant-poster .instant-copy {
+  position: absolute; top: 59.4%; left: 6.6%; z-index: 2;
+  padding-left: 1.26cqw; border-left: max(1px,.09cqw) solid currentColor;
+}
+.instant-poster .instant-name {
+  display: block; margin: 0; line-height: 1.15; white-space: nowrap;
+  font-weight: 750; font-size: 2.82cqw; letter-spacing: -.048em; color: inherit;
+}
+.instant-poster .instant-name span { font-size: .72em; font-weight: 620; }
+.instant-poster .instant-caption {
+  display: block; font-size: 1.05cqw; font-weight: 440; line-height: 1.6;
+  color: #f0e9e6; letter-spacing: .015em; white-space: nowrap; margin: .84cqw 0 0;
+}
+.instant-poster .instant-credit {
+  position: absolute; bottom: 7.4%; left: 6.6%; font-size: .98cqw;
+  display: flex; align-items: center; color: #e8e2df; line-height: 1.3;
+  font-weight: 500; letter-spacing: .055em;
+}
+.instant-credit span + span::before {
+  content: ""; display: inline-block; width: 1px; height: .58em; margin: 0 1.1em;
+  vertical-align: .06em; background: #ffffff80;
+}
+.taobao-instant-home-cover:focus-visible { outline: 3px solid var(--lime); outline-offset: -4px; }
+@media (prefers-reduced-motion: no-preference) {
+  .taobao-instant-home-cover .instant-hand { transition: transform .55s cubic-bezier(.22,.7,.26,1); }
+  .taobao-instant-home-cover:is(:hover,:focus-visible) .instant-hand { transform: translateX(-41.6%) scale(1.035) rotate(-1deg); }
+}
+@container (max-width: 650px) {
+  .taobao-instant-home-cover .instant-note, .taobao-instant-home-cover .instant-credit { display: none; }
+  .taobao-instant-home-cover .instant-name { font-size: 3.35cqw; }
+  .taobao-instant-home-cover .instant-caption { display: none; }
+}

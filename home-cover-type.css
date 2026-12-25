@@ -1,0 +1,264 @@
+/* Selected work only. All type scales with its own cover, like the fashion opening. */
+#selected-projects .project-art {
+  --copy-edge: 4cqw;
+  --copy-floor: 3.7125cqw; /* 6.6% of a 16:9 cover */
+  --label-size: max(10px, 1cqw);
+  --label-tracking: .075em;
+  --label-gap: 1.1cqw;
+  --title-size: 5cqw;
+  --title-leading: 1.16;
+  --summary-size: max(12px, 1.32cqw);
+  --summary-gap: 1.4cqw;
+  --action-size: max(12px, 1.18cqw);
+  --action-gap: 1.7cqw;
+  --action-height: max(36px,3.8cqw);
+  --copy-clearance: calc(var(--copy-floor) + var(--action-height) + var(--action-gap));
+}
+@media (max-width: 600px) {
+  #selected-projects .project-art {
+    --copy-edge: 5.5cqw;
+    --copy-floor: 8.4cqw;
+    --label-size: max(10px, 3cqw);
+    --label-gap: 2.4cqw;
+    --title-size: 9cqw;
+    --title-leading: 1.2;
+    --summary-size: max(12px, 3.75cqw);
+    --summary-gap: 3.1cqw;
+    --action-size: max(12px, 3.7cqw);
+    --action-gap: 4.6cqw;
+    --action-height: max(11cqw, 36px);
+  }
+}
+
+.home-page #selected-projects .project-card .project-art :is(.case-visual-eyebrow,.byline,.device-kicker,.instant-note,.jd-label,.eyeline) {
+  margin: 0 0 var(--label-gap);
+  font: 650 var(--label-size)/1.6 var(--display);
+  letter-spacing: var(--label-tracking);
+  text-align: left;
+}
+.home-page #selected-projects .project-card .project-art :is(h1,h3) {
+  margin: 0; font: 620 var(--title-size)/var(--title-leading) var(--display);
+  letter-spacing: -.055em; text-align: left;
+}
+#selected-projects .project-card .project-art :is(h1,h3) > span {
+  font: inherit; letter-spacing: inherit;
+}
+.home-page #selected-projects .project-card .project-art :is(.case-visual-description,.mm-cover-copy p,.device-summary,.instant-caption,.jd-copy p,.hook) {
+  margin: var(--summary-gap) 0 0;
+  font: 400 var(--summary-size)/1.7 var(--display);
+  letter-spacing: normal; text-align: left;
+}
+#selected-projects .hook strong { font-weight: inherit; }
+#selected-projects .project-art .award-jump strong {
+  font: 650 var(--action-size)/1.5 var(--display); letter-spacing: normal;
+}
+
+/* Anchor the action to the cover, independently of its copy or artwork. */
+#selected-projects .project-art > .project-cta {
+  position: absolute; z-index: 5; left: var(--copy-edge); bottom: var(--copy-floor);
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--action-gap);
+  min-height: var(--action-height); padding: max(6px,.75cqw) max(12px,1.7cqw);
+  border: 1px solid #ffffff75; border-radius: 99px; background: #0c1b2440; color: #fff;
+  font: 650 var(--action-size)/1.5 var(--display); letter-spacing: normal; white-space: nowrap;
+}
+#selected-projects .project-cta > span {
+  display: grid; place-items: center; width: 1.75em; height: 1.75em; border-radius: 50%;
+  background: #fff; color: #111317; font-size: 1.04em; line-height: 1;
+}
+#selected-projects .project-art:is(:hover,:focus-visible) > .project-cta {
+  border-color: #fff; background: #0c1b245f;
+}
+@media (max-width: 600px) {
+  #selected-projects .project-art > .project-cta { padding: 2.2cqw 4.6cqw; }
+}
+
+@media (max-width: 500px) {
+  #selected-projects .project-art { --label-tracking: .04em; }
+}
+
+/* Only the eyebrow, title and description participate in centering.
+   Actions, awards and supporting metadata remain independently anchored. */
+#selected-projects .case-visual-hero .case-visual-bottom,
+#selected-projects .mm-cover .mm-cover-copy,
+#selected-projects .project-art.device-opening .device-copy,
+#selected-projects .project-art.jd-cover .jd-copy,
+#selected-projects .kitchen-lineup .vip-hero-copy {
+  position: absolute; inset: 0 var(--copy-edge);
+  width: auto; height: auto; margin: 0; padding: 0; transform: none;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 0;
+}
+/* Keep the award directly under the description, clear of the card action. */
+#selected-projects .mm-cover .mm-cover-copy {
+  max-width: 41cqw; top: 50%; bottom: auto; transform: translateY(-50%);
+}
+#selected-projects .mm-cover .award-jump {
+  position: absolute; left: 1.45cqw; top: calc(100% + 1.8cqw);
+  margin: 0; white-space: nowrap;
+}
+/* Cover the baked-in divider, then draw the same 4/304 line at half opacity. */
+#selected-projects .mm-cover .if-logo::before, #selected-projects .mm-cover .if-logo::after {
+  content:""; position:absolute; z-index:1; inset:0; pointer-events:none;
+}
+#selected-projects .mm-cover .if-logo::before { background:#ed1d26; clip-path:inset(0 46%); }
+#selected-projects .mm-cover .if-logo::after {
+  background:#fff; opacity:.5;
+  clip-path:inset(0 calc(50% - 2 / 304 * 100%));
+}
+@media (min-width: 601px) and (max-width: 800px) {
+  #selected-projects .mm-cover .mm-cover-copy {
+    top: auto; bottom: var(--copy-clearance); transform: none;
+  }
+  #selected-projects .mm-cover .award-jump {
+    position: static; margin: 1.8cqw 0 0 1.45cqw;
+  }
+}
+#selected-projects .byline b { order: 1; }
+#selected-projects .project-art.jd-cover .jd-copy { grid-column: auto; max-width: 39cqw; }
+#selected-projects .project-art.jd-cover .jd-art { grid-column: 3; }
+#selected-projects .project-art.jd-cover .jd-copy p { max-width: none; text-wrap: balance; }
+#project-jd .jd-copy p > span { white-space: nowrap; }
+#selected-projects .project-art.device-opening .device-copy { width: 39cqw; right: auto; }
+#selected-projects .device-opening .device-meta { inset-inline: var(--copy-edge); }
+#selected-projects .device-opening :is(.level-tierline,.travel-cover-footer) {
+  inset: 13% auto auto var(--copy-edge);
+}
+#selected-projects .device-opening .device-copy :is(h1,h3) > span:first-child {
+  display: inline-block; margin: 0 .18em 0 0; font: inherit; letter-spacing: inherit;
+}
+
+/* Keep the campaign line breaks and use the membership cover’s type scale. */
+#selected-projects .kitchen-lineup .device-backdrop { opacity: .56; }
+#selected-projects .kitchen-lineup .vip-hero-copy {
+  z-index: 3; text-align: left;
+}
+#selected-projects .kitchen-lineup .vip-hero-kicker {
+  display: flex; align-items: center; gap: .77em; margin: 0 0 1.97cqw;
+  font-size: var(--label-size); line-height: 1.7; letter-spacing: .12em; color: #e5c8a3;
+}
+#selected-projects .vip-hero-kicker > span {
+  width: .54em; height: .54em; border-radius: 50%; background: #e8c99b; box-shadow: 0 0 1.38em #e8c99b66;
+}
+.home-page #selected-projects .project-card .kitchen-lineup .vip-hero-copy :is(h1,h3) {
+  color: #fff8ed; white-space: nowrap;
+}
+#selected-projects .project-card .kitchen-lineup :is(h1,h3) .vip-hero-brand {
+  display: block; margin-bottom: 1.64cqw;
+}
+#selected-projects .kitchen-lineup .vip-hero-name { display: block; }
+#selected-projects .kitchen-lineup .vip-hero-description {
+  margin: 0; font-size: var(--summary-size); line-height: 1.9; color: #e2cdb4;
+}
+@media (min-width: 601px) {
+  /* Keep all five devices opaque so the background lettering stays behind them. */
+  #selected-projects .kitchen-lineup::before {
+    background: var(--kitchen-fade),
+      radial-gradient(ellipse 44% 120% at left 27%,
+        #21140d 16%, #25170ff9 35%, #2e1c12ed 52%, #372114da 62%,
+        #402714ac 71%, #5331195c 80%, #70472518 88%, transparent 96%);
+  }
+}
+@media (min-width: 601px) and (max-width: 800px) {
+  #selected-projects .kitchen-lineup .vip-hero-copy { bottom: 5cqw; }
+}
+
+@media (max-width: 600px) {
+  #selected-projects .mm-cover .award-jump { left: 0; top: calc(100% + var(--action-gap)); }
+  .home-page #selected-projects :is(#project-multimodal,#project-jd) .project-art,
+  .home-page #selected-projects .project-card .project-art.device-opening { aspect-ratio: 2 / 3; }
+  #selected-projects .mm-cover .mm-cover-copy,
+  #selected-projects .project-art.jd-cover .jd-copy { max-width: none; }
+  #selected-projects .mm-cover > :is(img,video), #selected-projects .mm-cover::after { top: 0; bottom: auto; }
+  #selected-projects .mm-cover::after {
+    height: calc(72cqw + 1px);
+    background: linear-gradient(transparent 22%,#09090a0e 34%,#09090a49 51%,#09090ab9 70%,#09090af2 87%,#09090a 99%);
+  }
+  #selected-projects .project-art.jd-cover .jd-art { position: absolute; top: 3.5cqw; right: 3.5cqw; width: 50cqw; margin: 0; }
+  #selected-projects .device-opening .device-meta { top: 4cqw; }
+  #selected-projects .device-opening :is(.level-tierline,.travel-cover-footer) { top: 12cqw; }
+  #selected-projects .device-opening .device-backdrop { top: 80cqw; bottom: auto; }
+  #selected-projects .device-opening .device-copy :is(h1,h3) br { display: inline; }
+  #selected-projects .project-art.device-opening .device-copy { width: 61cqw; }
+  #selected-projects .device-opening .phone-pair > :first-child { top: 20cqw; left: 65%; width: 25%; }
+  #selected-projects .device-opening .phone-pair > :last-child { top: 83cqw; left: 69%; width: 24%; }
+
+  /* Keep both rows of devices outside the copy and the shared button. */
+  .home-page #selected-projects #project-vip-marketing .kitchen-lineup { aspect-ratio: auto; }
+  #selected-projects .kitchen-lineup .vip-hero-copy {
+    position: relative; inset: auto; padding: 60cqw var(--copy-edge) 88cqw;
+  }
+  #selected-projects .kitchen-lineup .vip-hero-kicker {
+    margin-bottom: 3.6cqw; letter-spacing: .08em;
+  }
+  #selected-projects .project-card .kitchen-lineup :is(h1,h3) .vip-hero-brand { margin-bottom: 3cqw; }
+  #selected-projects .kitchen-lineup .vip-hero-description { margin-top: 1.2cqw; }
+  #selected-projects .kitchen-lineup .kitchen-phone { top: 4cqw; width: 25%; padding: 1.12cqw; }
+  #selected-projects .kitchen-lineup .kitchen-inner-left { left: 22.75%; }
+  #selected-projects .kitchen-lineup .kitchen-inner-right { right: 22.75%; }
+  #selected-projects .kitchen-lineup :is(.kitchen-outer-left,.kitchen-outer-right) {
+    top: auto; bottom: 29cqw; width: 23%; padding: 1.03cqw;
+  }
+  #selected-projects .kitchen-lineup .kitchen-outer-left { left: 9.5%; }
+  #selected-projects .kitchen-lineup .kitchen-outer-right { right: 9.5%; }
+  #selected-projects .kitchen-lineup .kitchen-center { left: 36.5%; top: auto; bottom: 25cqw; width: 27%; padding: 1.2cqw; }
+  #selected-projects .kitchen-lineup .device-backdrop { top: auto; bottom: 68cqw; opacity: .1456; }
+  #selected-projects .kitchen-lineup::before {
+    background:
+      radial-gradient(ellipse 107% 24% at left 42%, #21140d 12%, #291910d9 41%, #3a231555 73%, transparent),
+      linear-gradient(180deg,transparent 16%,#140c0440 23%,#180f08a3 31%,#1c120a9e 54%,transparent 68%,#0000001a 76%,#03040578 85%,#0b0c0ed9 93%,#111214);
+  }
+}
+
+@media (max-width: 350px) {
+  #selected-projects .device-copy .device-summary { text-wrap: balance; }
+  #selected-projects .device-copy .device-summary br { display: none; }
+}
+
+/* The industry and Taobao text keep their lower alignments. */
+#selected-projects .ix-cover .ix-cover-copy { position: absolute; inset: auto var(--copy-edge) var(--copy-clearance); display: block; }
+#selected-projects .ix-cover .ix-cover-copy .hook {
+  display: grid; grid-template-columns: repeat(4,max-content); gap: 0 2.25cqw;
+}
+
+@media (min-width: 601px) and (max-width: 731px) {
+  .home-page #selected-projects #project-industry .ix-cover { aspect-ratio: 100 / 63; }
+  #selected-projects .ix-cover .ix-cover-copy .hook { grid-template-columns: repeat(2,max-content); }
+}
+
+/* Place the original Taobao note, title and description in one stack. */
+.home-page .projects #selected-projects .project-card .instant-poster {
+  display: grid; align-content: end; justify-items: start;
+}
+#selected-projects .project-art.instant-poster :is(.instant-note,.instant-copy) {
+  display: block; position: relative; inset: auto; z-index: 2; padding: 0; border: 0;
+  margin-left: var(--copy-edge);
+}
+.home-page #selected-projects .project-card .project-art .instant-note { margin-left: var(--copy-edge); }
+#selected-projects .instant-poster .instant-copy { margin-bottom: var(--copy-clearance); }
+#selected-projects .instant-poster .instant-display { top: 31%; }
+#selected-projects .instant-poster .instant-name span { display: block; margin-left: -.48em; }
+#selected-projects .instant-poster .instant-copy .instant-caption { white-space: normal; max-width: 34cqw; text-wrap: balance; }
+#selected-projects .instant-poster .instant-caption span { white-space: nowrap; }
+@media (min-width: 601px) and (max-width: 755px) {
+  #selected-projects .instant-poster .instant-display { top: 22%; }
+}
+@media (min-width: 601px) and (max-width: 700px) {
+  #selected-projects .instant-poster .instant-display { top: 15%; }
+  #selected-projects .project-art.jd-cover .jd-copy { top: auto; bottom: var(--copy-clearance); }
+}
+@media (max-width: 600px) {
+  #selected-projects .ix-cover .ix-cover-copy { position: relative; inset: auto; padding: 0 var(--copy-edge) var(--copy-clearance); }
+  #selected-projects .ix-cover .ix-cover-copy .hook { grid-template-columns: 1fr; }
+  .home-page .projects #selected-projects .project-card .instant-poster { aspect-ratio: 100 / 116; }
+  #selected-projects .instant-poster .instant-copy .instant-caption { max-width: max(44cqw,11em); }
+  #selected-projects .instant-poster .instant-display { top: 18%; }
+  #selected-projects .instant-poster .instant-hand { left: 74%; height: 66cqw; }
+
+  /* Keep all four film panels visible at their original proportions. */
+  .home-page #selected-projects #project-industry .ix-cover { --film-height: 92.8cqw; }
+  #selected-projects .ix-cover .ix-cover-copy { padding-top: calc(var(--film-height) + 2cqw); }
+  #selected-projects .ix-film { isolation: isolate; }
+  #selected-projects .ix-portrait {
+    display: block; position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; pointer-events: none;
+  }
+
+}

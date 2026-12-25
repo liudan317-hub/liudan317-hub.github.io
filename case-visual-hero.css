@@ -1,0 +1,83 @@
+/* Shared project opening: immersive artwork, title and an in-page entry. */
+.case-visual-page .site-header { background: rgba(10,13,13,.24); border-bottom: 1px solid rgba(255,255,255,.07); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.case-visual-hero { position: relative; isolation: isolate; height: 100svh; min-height: 700px; overflow: hidden; background: #101713; color: #fff; }
+.case-visual-art,.case-visual-image,.case-visual-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
+.case-visual-art { z-index: -3; overflow: hidden; }
+.case-visual-image { display: block; z-index: -3; object-fit: cover; }
+.case-visual-shade { z-index: -1; pointer-events: none; background: linear-gradient(0deg,rgba(5,9,10,.94) 0%,rgba(5,9,10,.6) 22%,rgba(5,9,10,.05) 55%,rgba(5,9,10,.26) 100%),linear-gradient(90deg,rgba(5,9,10,.38),transparent 65%); }
+.case-visual-bottom { position: absolute; z-index: 2; left: 50%; bottom: 54px; transform: translateX(-50%); display: flex; align-items: flex-end; justify-content: space-between; gap: 48px; }
+.case-visual-heading { min-width: 0; max-width: 950px; }
+.case-visual-eyebrow { margin: 0 0 16px; color: #CAF44B; font-size: 14px; font-weight: 650; line-height: 1.6; letter-spacing: .075em; }
+.case-visual-heading h1 { margin: 0; color: #fff; font-size: clamp(44px,5vw,80px); line-height: 1.16; font-weight: 620; letter-spacing: -.055em; text-wrap: balance; }
+.case-visual-description { max-width: 760px; margin: 20px 0 0; color: #e3e7e3; font-size: 18px; line-height: 1.7; }
+.case-visual-cta { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; gap: 24px; min-height: 54px; padding: 12px 24px; border: 1px solid rgba(255,255,255,.45); border-radius: 999px; background: rgba(16,20,20,.32); color: #fff; font-size: 16px; font-weight: 650; line-height: 1.5; white-space: nowrap; backdrop-filter: blur(12px); transition: background .2s,color .2s,border-color .2s; }
+.case-visual-cta > span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: #111317; background: #fff; font-size: 19px; }
+.case-visual-cta:hover { color: #111317; background: #CAF44B; border-color: #CAF44B; }
+.case-visual-cta:focus-visible { outline: 3px solid #CAF44B; outline-offset: 6px; }
+.case-visual-overview { padding-block: 56px; }
+.case-visual-overview .case-summary { margin-top: 0; }
+.case-visual-overview .case-meta { margin-bottom: 0; }
+.case-visual-overview .case-summary { max-width: 940px; color: #5c666b; font-size: 18px; line-height: 1.85; }
+.case-visual-material { margin: 20px 0 0; color: #6f797d; font-size: 14px; line-height: 1.8; }
+/* Keep both pet grid gaps 1px wider than the scaled fashion artwork. */
+.case-visual-hero--pet { container-type: size; }
+.case-visual-hero--pet > .case-visual-art { top: 83px; height: auto; }
+.pet-hero-panels { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); grid-template-rows: repeat(2,minmax(0,1fr)); gap: calc(1px + 6 * max(100cqw / 3840, 100cqh / 2160)); width: 100%; height: 100%; background: #182638; }
+.pet-hero-panels img { display: block; min-width: 0; min-height: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pet-focus,50% 30%); }
+.commerce-hero-scene { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(ellipse at 65% 40%,#759c65 0%,#284737 38%,#111e19 74%); }
+.commerce-hero-halo { position: absolute; width: 900px; height: 900px; border: 1px solid rgba(202,244,75,.2); border-radius: 50%; left: 40%; top: -12%; box-shadow: 0 0 0 80px rgba(202,244,75,.025),0 0 0 160px rgba(202,244,75,.015); }
+.commerce-hero-sheet { position: absolute; width: min(33vw,500px); min-width: 290px; padding: 35px; border: 1px solid rgba(255,255,255,.55); border-radius: 20px; box-shadow: 0 28px 80px rgba(0,0,0,.25); }
+.commerce-hero-sheet-back { top: 12%; left: 32%; height: 470px; transform: rotate(-13deg); background: #e1e8db; color: #3c5141; }
+.commerce-hero-sheet-back > span { font-size: 20px; font-weight: 650; }
+.commerce-hero-sheet-back > i { display: block; height: 34px; width: 80%; margin-top: 28px; background: #a7b8a1; border-radius: 4px; }
+.commerce-hero-sheet-back > i:last-child { width: 58%; }
+.commerce-hero-sheet-front { left: 54%; top: 15%; transform: rotate(8deg); background: #f3f6ed; color: #1d3e2d; }
+.commerce-hero-sheet-front > span { font-size: 13px; font-weight: 800; letter-spacing: .12em; }
+.commerce-hero-sheet-front > p { margin: 40px 0 9px; font-size: 20px; }
+.commerce-hero-sheet-front > strong { display: block; font-size: clamp(38px,3.7vw,56px); font-weight: 700; letter-spacing: -.06em; }
+.commerce-hero-rule { display: flex; gap: 14px; align-items: center; margin-top: 35px; }
+.commerce-hero-rule b { width: 28px; height: 28px; border-radius: 50%; background: #d3dfc9; }
+.commerce-hero-rule i { width: 72%; height: 10px; border-radius: 8px; background: #bbcbb0; }
+.commerce-hero-next { margin-top: 40px; padding: 17px; border-radius: 7px; text-align: center; background: #CAF44B; color: #1a3021; font-size: 18px; font-weight: 650; }
+.case-visual-hero--fashion .case-visual-image { object-position: 65% center; }
+.rules-case-page.case-visual-page .rules-intro { padding-top: 56px; border-top: 0; }
+@media (max-width:800px) {
+  .case-visual-hero--pet > .case-visual-art { top: 73px; }
+  .pet-hero-panels { grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: repeat(5,minmax(0,1fr)); }
+  .commerce-hero-sheet { padding: 25px; width: 340px; min-width: 0; }
+  .commerce-hero-sheet-back { left: 5%; top: 14%; }
+  .commerce-hero-sheet-front { left: 36%; top: 16%; }
+  .case-visual-hero { min-height: 660px; }
+  .case-visual-bottom { bottom: 40px; align-items: flex-start; flex-direction: column; gap: 25px; }
+  .case-visual-heading h1 { font-size: clamp(36px,6.5vw,60px); }
+  .case-visual-description { font-size: 17px; max-width: 650px; }
+  .case-visual-art .case-visual-image,.case-visual-hero--fashion .case-visual-image { object-position: 73% center; }
+  .case-visual-overview { padding-block: 40px; }
+}
+@media (max-width:600px) {
+  .case-visual-hero--pet > .case-visual-art { top: 65px; }
+  .pet-hero-panels { gap: calc(1px + 4.5 * max(100cqw / 1800, 100cqh / 3200)); }
+}
+@media (max-width:500px) {
+  .case-visual-hero--fashion .case-visual-image { object-position: center; }
+  .commerce-hero-sheet { width: 260px; padding: 22px; border-radius: 14px; }
+  .commerce-hero-sheet-back { left: -12%; top: 13%; height: 380px; }
+  .commerce-hero-sheet-front { left: 35%; top: 15%; }
+  .commerce-hero-sheet-front > strong { font-size: 36px; }
+  .case-visual-overview .case-summary { font-size: 16px; }
+  .case-visual-hero { min-height: 640px; }
+  .case-visual-bottom { bottom: 32px; gap: 22px; }
+  .case-visual-eyebrow { margin-bottom: 12px; font-size: 12px; letter-spacing: .04em; }
+  .case-visual-heading h1 { font-size: clamp(32px,9vw,44px); line-height: 1.22; }
+  .case-visual-description { margin-top: 15px; font-size: 16px; }
+  .case-visual-cta { min-height: 48px; gap: 18px; padding: 10px 20px; font-size: 15px; }
+  .case-visual-cta > span { width: 25px; height: 25px; }
+  .rules-case-page.case-visual-page .rules-intro { padding-top: 32px; }
+}
+@media (prefers-reduced-motion:reduce) { .case-visual-cta { transition: none; } }
+@media print {
+  .case-visual-hero--pet > .case-visual-art { top: 0; }
+  .case-visual-hero { height: 170mm; min-height: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .case-visual-cta { display: none; }
+  .case-visual-bottom { bottom: 15mm; }
+}

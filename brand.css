@@ -1,0 +1,18 @@
+/* Selected handwriting: baseline-anchored 22-degree shear, with the shortened lettering height retained. */
+.brand-signature { display: block; width: 114.68px; height: 60px; flex: 0 0 auto; color: inherit; }
+.brand-signature path { fill: currentColor; }
+@media (max-width:1000px) {
+  .brand-signature { width: 100.08px; height: 52px; }
+}
+@media (max-width:600px) {
+  .site-header .header-inner { display: flex; justify-content: space-between; gap: 12px; }
+  .site-header .brand { position: static; order: 2; left: auto; transform: none; margin-left: auto; }
+  .site-header .main-nav { order: 1; flex: 0 0 auto; }
+  .site-header .header-note { display: none; }
+  .brand-signature { width: 72.97px; height: 38px; }
+  .home-page .site-header .brand { position: absolute; left: 50%; transform: translateX(-50%); margin: 0; }
+  .home-page .site-header .header-note { display: inline-flex; }
+}
+@media (max-width:360px) {
+  .brand-signature { width: 66.72px; height: 35px; }
+}

@@ -1,0 +1,22 @@
+@media (max-width: 360px) {
+  .home-page #project-multimodal .project-body h3 { font-size:min(30px,8.4vw); }
+}
+.home-page .projects #project-multimodal .mm-cover {
+  display: block;
+  padding: 0;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #050506;
+}
+.mm-cover img { display:block; width:100%; height:auto; }
+.mm-cover video {
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+  opacity:0; pointer-events:none;
+}
+.home-page #project-multimodal .mm-cover:focus-visible { outline: 3px solid var(--lime); outline-offset: -4px; }
+@media (prefers-reduced-motion: no-preference) {
+  .mm-cover img { transition: transform .5s ease; }
+  .mm-cover video { transition: opacity .2s ease, transform .5s ease; }
+  .mm-cover video[data-playing] { opacity:1; }
+  .mm-cover:is(:hover, :focus-visible) :is(img,video) { transform: scale(1.025); }
+}

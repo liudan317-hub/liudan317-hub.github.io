@@ -1,0 +1,89 @@
+/* Use the header's .shell for both ends of each chapter row. */
+.case-chapters-inner { justify-content: space-between; gap: 24px; }
+@media (max-width: 800px) {
+  .case-chapters-inner { gap: 18px; }
+}
+
+/* These fixed headers have a 1px bottom border. Align the first anchor and the sticky row. */
+:is(.rules-root, .instant-root, .levels-root, .vip-root) {
+  --case-header-height: 83px;
+  --case-chapters-height: 66px;
+  scroll-padding-top: calc(var(--case-header-height) + var(--case-chapters-height));
+}
+:is(.rules-root, .instant-root, .levels-root, .vip-root) .case-chapters { top: var(--case-header-height); }
+@media (max-width: 800px) {
+  :is(.rules-root, .instant-root, .levels-root, .vip-root) { --case-header-height: 73px; }
+}
+@media (max-width: 600px) {
+  :is(.rules-root, .instant-root, .levels-root, .vip-root) {
+    --case-header-height: 65px;
+    --case-chapters-height: 56px;
+  }
+}
+
+/* The middle link stays centred even when neighbouring project names differ in length. */
+.case-navigation {
+  background: #fff;
+  color: #111317;
+  padding-top: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  --nav-rule: #cdcdcf;
+}
+.case-navigation--dark {
+  background: var(--rules-bg, #111317);
+  color: #fff;
+  --nav-rule: rgb(255 255 255 / 24%);
+}
+.case-navigation > .shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  border-top: 1px solid var(--nav-rule);
+  padding-block: 17px 27px;
+}
+.case-navigation a {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 48px;
+  column-gap: .3em;
+  white-space: nowrap;
+  color: inherit;
+  text-underline-offset: .35em;
+}
+.case-navigation a[rel="next"] {
+  justify-self: end;
+  justify-content: flex-end;
+  text-align: right;
+}
+.case-navigation-title {
+  margin-inline-start: .7em;
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.case-navigation a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.case-navigation a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 960px) {
+  .case-navigation { font-size: 14px; }
+  .case-navigation > .shell { gap: 14px; }
+}
+@media (max-width: 760px) {
+  .case-navigation > .shell { align-items: start; gap: 8px; padding-block: 10px 16px; }
+  .case-navigation a { padding-block: 13px; min-width: 0; }
+  .case-navigation a[rel] { flex-wrap: wrap; row-gap: 6px; }
+  .case-navigation-title {
+    order: 1;
+    flex-basis: 100%;
+    margin-inline-start: 0;
+    font-size: 13px;
+    opacity: .77;
+  }
+}
+@media print { .case-navigation { display: none; } }

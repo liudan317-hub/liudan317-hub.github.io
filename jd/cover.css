@@ -1,0 +1,59 @@
+/* Same diffuse top light and oversized backdrop as Pet Global Trip, in JD red. */
+.jd-field {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  color:#fff;
+  background:#bd2311;
+}
+.jd-field::before {
+  content:""; position:absolute; z-index:-1; inset:-12%; pointer-events:none;
+  background:
+    radial-gradient(ellipse 74% 79% at 86% 15%, #ff793f, #ff5026 23%, #ff391ac7 43%, #fa2e1338 64%, transparent 83%),
+    radial-gradient(ellipse 94% 67% at 18% -7%, #ff592f, #ff381ca3 36%, transparent 78%),
+    linear-gradient(180deg, transparent 36%, #541e1814 53%, #2113148c 90%);
+  filter:blur(4.5cqw);
+}
+.jd-backdrop {
+  position:absolute; z-index:-1; bottom:7%; left:0;
+  font:750 25cqw/.85 Arial,sans-serif; letter-spacing:-.085em;
+  white-space:nowrap; pointer-events:none; user-select:none;
+  background:linear-gradient(165deg,#ffeadb 5%,#ff9a71 42%,#943818 84%);
+  background-clip:text; -webkit-background-clip:text; color:transparent; opacity:.23;
+}
+@media (max-width:600px) {
+  .jd-backdrop { top:80cqw; bottom:auto; left:.5%; font-size:28.5cqw; }
+}
+.jd-art {
+  display:block; position:relative; width:100%; aspect-ratio:1; isolation:isolate;
+  font-size:0; pointer-events:none;
+}
+.jd-art .jd-phone {
+  position:absolute; display:block; width:43%; aspect-ratio:.511;
+  background:#fff; border-radius:12.4% / 6.35%;
+  box-shadow: inset 1px 2px 3px #fff, inset -1px -3px 5px #d2d2d9,
+    1px 3px 0 #edc9c8, 4px 7px 0 #f9b6ab, 6px 11px 0 #e99589, 9px 30px 34px #90000a4d;
+}
+.jd-art .jd-phone::before, .jd-art .jd-phone::after {
+  position:absolute;content:""; background:#ecebed; height:.86%;width:16%;left:42%;top:3.12%;border-radius:18px;
+}
+.jd-art .jd-phone::after {top:auto;bottom:2.1%; width:27%; left:36.5%;height:.65%}
+.jd-art .jd-phone :is(video,img) {
+  position:absolute; display:block; width:94%; height:85.55%; top:7.5%; left:3%;
+  border-radius:2.2% / 1.23%; object-fit:cover; max-width:none; opacity:1;
+}
+.jd-art .jd-rear { left:7%; top:11%; transform:rotate(-13deg); }
+.jd-art .jd-front { left:48%; top:9%; transform:rotate(10deg); }
+.jd-art .jd-joy {position:absolute;width:47%;height:auto;right:-6%;top:-12.1%;transform:rotate(7deg);filter:drop-shadow(0 6px 5px #c1081e35)}
+.home-page .projects #project-jd .jd-cover {
+  display:flex; align-items:center; justify-content:center; height:auto; aspect-ratio:2.15; padding:0 9%;
+}
+#project-jd .project-body p {text-wrap:balance}
+#project-jd .project-body p span {display:inline-block}
+#project-jd .jd-art {width:48%;transition:transform .55s ease}
+#project-jd .jd-cover:is(:hover,:focus-visible) .jd-art {transform:scale(1.035)}
+#project-jd .jd-cover:focus-visible {outline:3px solid var(--lime);outline-offset:-4px}
+@media (max-width:600px){
+  .home-page .projects #project-jd .jd-cover {aspect-ratio:1.74;padding:0 6%}
+  #project-jd .jd-art {width:55%}
+}

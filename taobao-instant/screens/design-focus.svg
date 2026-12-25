@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 1920 1080" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-rendering="geometricPrecision">
+<title>淘宝小时达 · 设计重点</title>
+<rect width="1920" height="1080"/>
+
+<defs>
+  <pattern id="weave" width="5.4" height="5.4" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)">
+    <path d="M0 1H5.4" stroke="#aaa" stroke-width="1" opacity=".10"/>
+    <path d="M1 0V5.4" stroke="#000" stroke-width="2.7" opacity=".58"/>
+  </pattern>
+  <pattern id="rib" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+    <path d="M0 2H4" stroke="#bbb" stroke-width="1" opacity=".09"/>
+  </pattern>
+  <radialGradient id="cloth">
+    <stop stop-color="#020202"/><stop offset=".62" stop-color="#030303"/>
+    <stop offset=".88" stop-color="#121212"/><stop offset="1" stop-color="#050505"/>
+  </radialGradient>
+  <radialGradient id="orb" cx=".74" cy=".34" r=".8">
+    <stop stop-color="#000"/><stop offset=".52" stop-color="#040404"/>
+    <stop offset=".86" stop-color="#141414"/><stop offset="1" stop-color="#292929"/>
+  </radialGradient>
+  <linearGradient id="down" x2="0" y2="1">
+    <stop stop-color="#fc8a44" stop-opacity="0"/><stop offset=".43" stop-color="#ff8d47" stop-opacity=".23"/>
+    <stop offset="1" stop-color="#ff7a0d"/>
+  </linearGradient>
+  <path id="arrow" d="M-17 0H17V17H28L0 52L-28 17H-17Z" fill="url(#down)"/>
+</defs>
+<rect y="123" width="1920" height="957" fill="url(#cloth)"/>
+<rect y="123" width="1920" height="957" fill="url(#weave)" opacity=".68"/>
+<circle cx="-105" cy="1124" r="414" fill="#121212"/>
+<circle cx="-105" cy="1124" r="414" fill="url(#rib)"/>
+<circle cx="824" cy="438" r="491" fill="url(#orb)"/>
+<circle cx="824" cy="438" r="491" fill="url(#rib)" opacity=".5"/>
+<circle cx="1529" cy="953" r="144" fill="url(#orb)" opacity=".72"/>
+<path d="M1572 455Q1738 284 1920 370V760Z" fill="url(#orb)"/>
+
+<defs>
+  <linearGradient id="peach">
+    <stop stop-color="#fbd5c8"/><stop offset=".21" stop-color="#ffb9a4"/>
+    <stop offset=".39" stop-color="#ffb6a4"/><stop offset=".44" stop-color="#ff8d5a"/>
+    <stop offset=".59" stop-color="#ffac79"/><stop offset=".78" stop-color="#ffbc91"/>
+    <stop offset="1" stop-color="#ffc599"/>
+  </linearGradient>
+  <linearGradient id="fold" x2="1" y2=".3">
+    <stop stop-color="#ffe6da"/><stop offset=".58" stop-color="#ff7464"/>
+    <stop offset=".85" stop-color="#ff9480"/><stop offset="1" stop-color="#ffab92" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="shine" x2="0" y2="1">
+    <stop stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#ff8c40" stop-opacity=".09"/>
+  </linearGradient>
+  <filter id="silk" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="11"/></filter>
+  <filter id="thread" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.7"/></filter>
+  <clipPath id="band"><path d="M0 0H1920V123H0Z"/></clipPath>
+  <g id="pointer" fill="#b3b3b3">
+    <path d="M0 0H57" stroke="#b3b3b3" stroke-width="2" stroke-dasharray="2 4"/>
+    <path d="M60 -5L69.5 0L60 5Z"/>
+  </g>
+</defs>
+<g clip-path="url(#band)">
+  <rect width="1920" height="123" fill="url(#peach)"/>
+  <rect width="1920" height="123" fill="url(#shine)"/>
+  <path d="M-5 -20C164 -4 378 39 553 47Q729 60 825 198H-5Z" fill="url(#fold)" filter="url(#silk)"/>
+  <path d="M-38 -20C58 -4 190 12 246 31S319 103 361 165H202L-40 72Z" fill="#f7e6e0" filter="url(#silk)"/>
+  <path d="M70 -6Q177 9 296 31Q337 40 382 79Q319 35 236 25Z" fill="#ff7b6c" opacity=".83" filter="url(#thread)"/>
+  <path d="M236 16Q337 39 355 86T490 160H373Q306 45 236 16Z" fill="#ff6f5d" opacity=".46" filter="url(#silk)"/>
+  <path d="M345 21Q426 89 610 116L683 154Q497 141 345 21Z" fill="#ffd79f" opacity=".84" filter="url(#silk)"/>
+  <path d="M-10 74Q90 109 177 133" stroke="#fff" stroke-width="3.8" opacity=".89" fill="none"/>
+  <path d="M-10 80Q70 106 162 134" stroke="#ff776b" stroke-width="2.2" opacity=".82" fill="none"/>
+</g>
+<text x="59" y="77" text-anchor="start" fill="#070707" font-size="40" font-weight="650" textLength="164" lengthAdjust="spacingAndGlyphs">设计重点</text>
+<g transform="rotate(90)" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#b2b2b2">
+<text x="152" y="-30">ALIBABA</text><text x="152" y="-15">AIGC Pet Design</text>
+<text x="513" y="-17" font-size="24" textLength="87" lengthAdjust="spacingAndGlyphs">.Design</text>
+<text x="1037" y="-15">2024</text></g>
+<text x="120" y="300" text-anchor="start" fill="#b3b3b3" font-size="28" font-weight="500" textLength="112" lengthAdjust="spacingAndGlyphs">设计目标</text><use href="#pointer" x="246" y="290"/>
+<text x="118" y="462" text-anchor="start" fill="#b3b3b3" font-size="28" font-weight="500" textLength="112" lengthAdjust="spacingAndGlyphs">业务策略</text><use href="#pointer" x="244" y="452"/>
+<text x="120" y="671" text-anchor="start" fill="#b3b3b3" font-size="28" font-weight="500" textLength="112" lengthAdjust="spacingAndGlyphs">设计手段</text><use href="#pointer" x="246" y="661"/>
+<rect x="348" y="228" width="1488" height="123" rx="20" fill="#583117"/>
+<text x="1055" y="280" text-anchor="middle" fill="#fff" font-size="28" font-weight="400" textLength="868" lengthAdjust="spacingAndGlyphs">在落实淘宝设计规范的基础上，平衡营销和常态化的体验的设计尺度，</text>
+<text x="1055" y="320" text-anchor="middle" fill="#fff" font-size="28" font-weight="400" textLength="700" lengthAdjust="spacingAndGlyphs">拓展垂类场景细分设计，助力业务提升用户粘性与转化。</text>
+<rect x="342" y="391" width="352" height="123" rx="20" fill="#583117"/><text x="518" y="466" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="204" lengthAdjust="spacingAndGlyphs">基础链路建设</text>
+<rect x="722" y="391" width="352" height="123" rx="20" fill="#583117"/><text x="898" y="466" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="204" lengthAdjust="spacingAndGlyphs">产品玩法建设</text>
+<rect x="1102" y="391" width="352" height="123" rx="20" fill="#583117"/><text x="1278" y="466" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="204" lengthAdjust="spacingAndGlyphs">营销场景建设</text>
+<rect x="1482" y="391" width="352" height="123" rx="20" fill="#583117"/><text x="1658" y="466" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="238" lengthAdjust="spacingAndGlyphs">新老客数据提升</text>
+<use href="#arrow" x="519" y="527"/>
+<use href="#arrow" x="898" y="527"/>
+<use href="#arrow" x="1279" y="527"/>
+<use href="#arrow" x="1661" y="527"/>
+<rect x="343" y="600" width="352" height="123" rx="20" fill="#583117"/><text x="519" y="675" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="170" lengthAdjust="spacingAndGlyphs">体验一致性</text>
+<rect x="723" y="600" width="352" height="123" rx="20" fill="#583117"/><text x="899" y="675" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="204" lengthAdjust="spacingAndGlyphs">玩法特色表达</text>
+<rect x="1104" y="600" width="352" height="123" rx="20" fill="#583117"/><text x="1280" y="675" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="204" lengthAdjust="spacingAndGlyphs">营销规范定义</text>
+<rect x="1484" y="600" width="352" height="123" rx="20" fill="#583117"/><text x="1660" y="675" text-anchor="middle" fill="#fff" font-size="34" font-weight="650" textLength="170" lengthAdjust="spacingAndGlyphs">差异化表达</text>
+<rect x="343" y="753" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="519" y="796" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="126" lengthAdjust="spacingAndGlyphs">首页框架升级</text>
+<rect x="343" y="832" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="519" y="875" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="146" lengthAdjust="spacingAndGlyphs">金刚区icon升级</text>
+<rect x="723" y="753" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="899" y="796" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="269" lengthAdjust="spacingAndGlyphs">省钱包、购物金、88VIP联合</text>
+<rect x="723" y="832" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="899" y="875" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="303" lengthAdjust="spacingAndGlyphs">支付成功页规范、 购后POP规范</text>
+<rect x="723" y="911" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="899" y="954" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="147" lengthAdjust="spacingAndGlyphs">夜间焕肤版规范</text>
+<rect x="1104" y="753" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="1280" y="796" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="177" lengthAdjust="spacingAndGlyphs">1分领活动框架规范</text>
+<rect x="1104" y="832" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="1280" y="875" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="210" lengthAdjust="spacingAndGlyphs">首页大促会场入口规范</text>
+<rect x="1104" y="911" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="1280" y="954" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="315" lengthAdjust="spacingAndGlyphs">年货节会场、榜单会场、会场组件</text>
+<rect x="1484" y="753" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="1660" y="796" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="168" lengthAdjust="spacingAndGlyphs">新人权益专项迭代</text>
+<rect x="1484" y="832" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="1660" y="875" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="126" lengthAdjust="spacingAndGlyphs">首页老客复购</text>
+<rect x="1484" y="911" width="352" height="70" rx="9" fill="#fff" fill-opacity="0.145"/><text x="1660" y="954" text-anchor="middle" fill="#aaa" font-size="21" font-weight="500" textLength="126" lengthAdjust="spacingAndGlyphs">店铺权益分发</text>
+</svg>

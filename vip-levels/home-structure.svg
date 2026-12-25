@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="1360" viewBox="-13 -49 402 680" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">青铜至钻石会员首页骨架</title>
+  <desc id="desc">顶部用身份卡展示会员等级和淘气值进度，中部按分类展示精选福利，底部提供生活卡和红包领取入口。</desc>
+  <style>
+    text { font-family: "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #40364a; font-size: 14px; font-weight: 600; }
+    .step { font: 600 21px "Helvetica Neue",Arial,sans-serif; fill: #805b98; }
+    .action { font-size: 12px; fill: #68467e; }
+    .on-dark { fill: white; }
+    .label { font-size: 12px; font-weight: 500; fill: #665972; }
+    .accent { fill: #805b98; }
+    .soft { fill: #ebe2f3; }
+    .block { fill: #f4f2f6; }
+    .bar { fill: #d5cedd; }
+    .rule { fill: none; stroke: #d9d3df; }
+    .line { fill: none; stroke: #8a759b; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <defs>
+    <linearGradient id="titanium" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#756d69"/>
+      <stop offset=".055" stop-color="#e6dad0"/>
+      <stop offset=".15" stop-color="#998d84"/>
+      <stop offset=".28" stop-color="#554f56"/>
+      <stop offset=".43" stop-color="#d5c7bd"/>
+      <stop offset=".65" stop-color="#857a76"/>
+      <stop offset=".81" stop-color="#48434a"/>
+      <stop offset=".95" stop-color="#e2d5c8"/>
+      <stop offset="1" stop-color="#8b807b"/>
+    </linearGradient>
+    <linearGradient id="key" x2="1" y2="0">
+      <stop stop-color="#474049"/>
+      <stop offset=".38" stop-color="#c8bdb4"/>
+      <stop offset="1" stop-color="#62575a"/>
+    </linearGradient>
+    <filter id="elevation" x="-8%" y="-5%" width="116%" height="112%">
+      <feDropShadow dx="1" dy="4" stdDeviation="4" flood-color="#34223f" flood-opacity=".18"/>
+    </filter>
+    <clipPath id="display"><rect x="76" y="-29" width="287" height="635" rx="38"/></clipPath>
+    <g id="category">
+      <circle class="bar" cy="8" r="8"/>
+      <rect class="bar" x="-10" y="22" width="20" height="4" rx="2"/>
+    </g>
+    <g id="benefit">
+      <rect class="block" width="136" height="54" rx="7"/>
+      <rect class="bar" x="10" y="10" width="61" height="7" rx="3.5"/>
+      <rect class="bar" x="10" y="23" width="40" height="4" rx="2"/>
+      <path class="line" d="M11 41h21m-4-4 4 4-4 4"/>
+      <path fill="#d8c9e6" d="M88 13h35q3 0 3 3v8a4 4 0 0 0 0 8v7q0 3-3 3H88q-3 0-3-3v-7a4 4 0 0 0 0-8v-8q0-3 3-3Z"/>
+      <path stroke="#fff" stroke-width="1.5" stroke-dasharray="3 2" d="M114 14v27"/>
+      <path class="line" d="m95 22 4.5 6 4.5-6m-9 6h9m-9 4h9m-4.5-4v7"/>
+    </g>
+    <g id="life-card" text-anchor="middle">
+      <rect class="block" width="82" height="76" rx="7"/>
+      <rect class="bar" x="13" y="10" width="56" height="6" rx="3"/>
+      <rect class="bar" x="23" y="22" width="36" height="4" rx="2"/>
+      <rect fill="#dbd2e4" x="30" y="32" width="22" height="14" rx="3"/>
+      <rect class="soft" x="11" y="50" width="60" height="20" rx="5"/>
+      <text class="action" x="41" y="64.5">限时领</text>
+    </g>
+    <g id="coupon">
+      <path fill="#fff" d="M5 0h46q5 0 5 5v24a4 4 0 0 0 0 8v8q0 5-5 5H5q-5 0-5-5v-8a4 4 0 0 0 0-8V5Q0 0 5 0Z"/>
+      <path stroke="#d9cde3" stroke-dasharray="3 2" d="M6 33h44"/>
+      <text x="28" y="23" font-size="16" text-anchor="middle" class="accent">¥</text>
+      <rect class="bar" x="15" y="39" width="26" height="5" rx="2.5"/>
+    </g>
+  </defs>
+
+  <!-- Three reading stages along the left edge of the wireframe. -->
+  <g text-anchor="middle" transform="translate(-13 0)">
+    <path d="M66 3h-8v160h8m0 10h-8v173h8m0 10h-8v242h8" fill="none" stroke="#bba9ca" stroke-width="1.3" stroke-linejoin="round"/>
+    <text class="step" x="24" y="79">01</text>
+    <text x="24" y="101">看等级</text>
+    <text class="step" x="24" y="255">02</text>
+    <text x="24" y="277">选权益</text>
+    <text class="step" x="24" y="473">03</text>
+    <text x="24" y="495">领福利</text>
+  </g>
+  <g id="phone" aria-hidden="true">
+    <g fill="url(#key)">
+      <rect x="63.5" y="76" width="4" height="24" rx="1.8"/>
+      <rect x="63.5" y="129" width="4" height="46" rx="1.8"/>
+      <rect x="63.5" y="190" width="4" height="46" rx="1.8"/>
+      <rect x="371.5" y="157" width="4" height="72" rx="1.8"/>
+    </g>
+    <rect x="66" y="-39" width="307" height="655" rx="48" fill="#50484b" filter="url(#elevation)"/>
+    <rect x="66.7" y="-38.3" width="305.6" height="653.6" rx="47.3" fill="url(#titanium)"/>
+    <rect x="69.5" y="-35.5" width="300" height="648" rx="44.5" fill="#100d13"/>
+    <rect x="195.5" y="-34" width="48" height="1.6" rx=".8" fill="#47434b"/>
+  </g>
+  <g clip-path="url(#display)">
+    <rect x="76" y="-29" width="287" height="635" fill="#fff"/>
+    <rect x="76" y="-29" width="287" height="196" fill="#f4eef9"/>
+    <rect x="180.5" y="-21" width="78" height="21" rx="10.5" fill="#100d13"/>
+    <circle cx="247.5" cy="-10.5" r="4" fill="#24212e"/>
+    <circle cx="247" cy="-11" r="1.6" fill="#373852"/>
+    <rect x="174.5" y="596" width="90" height="3.5" rx="1.75" fill="#211d25"/>
+  </g>
+
+  <!-- Tier tabs and member identity card. -->
+  <g id="identity">
+    <path class="line" d="m96 15-6 6 6 6"/>
+    <path stroke="#d2c6dc" stroke-linecap="round" stroke-width="6" d="M114 21h20m17 0h20m54 0h20m17 0h20m17 0h20"/>
+    <path stroke="#805b98" stroke-linecap="round" stroke-width="6" d="M188 21h20"/>
+    <path stroke="#805b98" stroke-linecap="round" stroke-width="2" d="M194 30h8"/>
+    <g fill="#8a759b"><circle cx="337" cy="21" r="1.5"/><circle cx="342" cy="21" r="1.5"/><circle cx="347" cy="21" r="1.5"/></g>
+    <rect x="89" y="40" width="261" height="113" rx="11" fill="#fff" stroke="#d9cae6"/>
+    <text x="102" y="69" style="font-size:17px">会员等级</text>
+    <path fill="#b6a0c9" d="m102 82 4-4 4 4-4 4Zm13 0 4-4 4 4-4 4Zm13 0 4-4 4 4-4 4Z"/>
+    <path class="bar" d="m141 82 4-4 4 4-4 4Zm13 0 4-4 4 4-4 4Z"/>
+    <circle cx="311" cy="74" r="23" fill="#f4eef9" stroke="#a991bd" stroke-dasharray="4 3"/>
+    <text x="311" y="79" class="accent" text-anchor="middle">IP</text>
+    <text class="label" x="102" y="115">淘气值</text>
+    <rect x="102" y="125" width="151" height="6" rx="3" class="soft"/>
+    <rect x="102" y="125" width="95" height="6" rx="3" class="accent"/>
+    <circle cx="197" cy="128" r="4.7" class="accent"/>
+    <rect x="267" y="110" width="70" height="27" rx="6" class="soft"/>
+    <text x="302" y="128" class="action" text-anchor="middle">快速升级</text>
+  </g>
+
+  <!-- Category rail, one featured tile and two stacked benefit cards. -->
+  <g id="discovery">
+    <rect class="soft" x="89" y="180" width="52" height="37" rx="7"/>
+    <g text-anchor="middle">
+      <text class="action" x="115" y="195">精选</text>
+      <text class="action" x="115" y="209">福利</text>
+    </g>
+    <use href="#category" x="164" y="186"/>
+    <use href="#category" x="207" y="186"/>
+    <use href="#category" x="250" y="186"/>
+    <use href="#category" x="293" y="186"/>
+    <use href="#category" x="336" y="186"/>
+    <rect class="block" x="89" y="224" width="117" height="115" rx="7"/>
+    <rect class="bar" x="100" y="235" width="79" height="7" rx="3.5"/>
+    <rect class="bar" x="100" y="249" width="47" height="4" rx="2"/>
+    <rect fill="#e6e0ec" x="100" y="261" width="95" height="43" rx="4"/>
+    <g class="line"><circle cx="138" cy="276" r="3"/><path d="m128 294 11-10 6 5 11-13 12 18Z"/></g>
+    <rect class="soft" x="100" y="310" width="95" height="22" rx="5"/>
+    <text x="147.5" y="325.5" class="action" text-anchor="middle">去领取</text>
+    <use href="#benefit" x="214" y="224"/>
+    <use href="#benefit" x="214" y="285"/>
+  </g>
+
+  <!-- Individual life cards and the shared coupon action. -->
+  <g id="claim">
+    <path class="rule" d="M76 351h287"/>
+    <text x="89" y="376">88VIP 生活卡</text>
+    <path class="line" d="m342 366 5 5-5 5"/>
+    <use href="#life-card" x="89" y="386"/>
+    <use href="#life-card" x="178.5" y="386"/>
+    <use href="#life-card" x="268" y="386"/>
+    <text x="89" y="486">每天领红包</text>
+    <path class="line" d="m342 476 5 5-5 5"/>
+    <rect class="soft" x="89" y="495" width="261" height="93" rx="9"/>
+    <use href="#coupon" x="97" y="502"/>
+    <use href="#coupon" x="160" y="502"/>
+    <use href="#coupon" x="223" y="502"/>
+    <use href="#coupon" x="286" y="502"/>
+    <rect x="97" y="558" width="245" height="24" rx="5" class="accent"/>
+    <text class="action on-dark" x="219.5" y="575" text-anchor="middle">一键领取</text>
+  </g>
+</svg>

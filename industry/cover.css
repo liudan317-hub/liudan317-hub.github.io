@@ -1,0 +1,19 @@
+.home-page .projects #project-industry .ix-cover {display:block;height:auto;aspect-ratio:16/9;padding:0}
+.home-page .projects #project-industry .ix-film > img.ix-art {display:block;width:100%;height:100%;object-fit:cover}
+.home-page .projects #project-industry h3 {font-size:clamp(30px,3.48vw,52px);line-height:1.27}
+.home-page .projects #project-industry h3 span {letter-spacing:-.058em}
+.home-page .projects #project-industry :is(h3, .project-body p) span {display:inline-block;max-width:100%}
+.home-page .projects #project-industry .ix-cover:focus-visible {outline:3px solid var(--lime);outline-offset:-3px}
+@media(max-width:650px){
+ .home-page .projects #project-industry h3 {font-size:min(6.95vw,36px)}
+ .home-page .projects #project-industry .project-topline {letter-spacing:.03em;font-size:10px}
+}
+.home-page .projects #project-industry .ix-motion {
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;opacity:0
+}
+@media screen and (prefers-reduced-motion:no-preference){
+ .home-page .projects #project-industry .ix-motion {transition:opacity .2s ease,transform .55s ease}
+ .home-page .projects #project-industry .ix-motion[data-playing] {opacity:1}
+ .ix-cover .ix-art {transition:transform .55s ease}
+ .ix-cover:is(:hover,:focus-visible) :is(.ix-art,.ix-motion) {transform:scale(1.025)}
+}

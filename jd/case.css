@@ -1,0 +1,187 @@
+.jd-root {scroll-padding-top:148px}
+.jd {background:#fff;--red:#d91823;--body:#595b60;--line:#dadbdc}
+.jd .site-header {background:#131416ec}
+.jd :is(h1,h2,h3,h4,p,figure) {margin:0}
+.jd :is(h1,h2,h3,h4) {font-weight:640;letter-spacing:-.046em;line-height:1.22}
+.jd h2 {font-size:clamp(38px,4.15vw,62px)}
+.jd h3 {font-size:clamp(24px,2.2vw,34px)}
+.jd h4 {font-size:clamp(20px,1.7vw,25px)}
+.jd p {font-size:clamp(16px,1.3vw,20px);line-height:1.87;color:var(--body);text-wrap:pretty}
+.jd p+p {margin-top:1em}
+.jd button {font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+.jd button:disabled {opacity:.3;cursor:default}
+.jd :is(button,a):focus-visible {outline-color:#0083de}
+.jd [hidden] {display:none!important}
+.jd .skip-link {z-index:50}
+.jd main img {display:block;width:100%;height:auto}
+.jd-label {font-weight:650;font-size:14px;line-height:1.6;letter-spacing:.09em;color:var(--red);margin-bottom:22px}
+.jd-opening {padding-top:82px}
+.jd-opening .shell {display:grid;grid-template-columns:45fr 55fr;align-items:center;min-height:clamp(528px,100svh - 82px,min(57vw,790px));padding-block:clamp(32px,5svh,60px);position:relative}
+@media(min-width:961px){
+  .jd-opening .jd-art {justify-self:center;width:min(100%,max(456px,100svh - 162px))}
+}
+.jd-opening .jd-label {font-size:clamp(14px,1.18vw,18px);letter-spacing:.12em;color:white}
+.jd-opening h1 {font-size:clamp(64px,7.6vw,106px);letter-spacing:-.038em;line-height:1.08;margin-left:-.04em}
+.jd-opening p {color:white;font-size:clamp(16px,1.5vw,22px);line-height:1.7;margin:1.35em 0 0}
+@media(min-width:651px) { .jd-opening p {max-width:90%} }
+.jd-copy {position:relative;z-index:1}
+.jd .case-chapters-inner {gap:24px;justify-content:space-between}
+.jd .case-chapters a {gap:8px}
+.jd .case-chapters a span {font-size:12px;color:#777b80;font-variant-numeric:tabular-nums}
+.jd .case-chapters a[aria-current="location"] span {color:var(--red)}
+.jd .case-chapters a[aria-current="location"] {border-color:var(--red)}
+.jd-pad {
+  padding-block:clamp(32px,4vw,56px);
+  --divider-space:clamp(24px,3vw,40px);
+}
+.jd-split {display:grid;grid-template-columns:41% 54%;gap:5%}
+.jd .jd-role {margin-top:clamp(16px,1.65vw,24px);font-size:clamp(16px,1.3vw,19px);text-wrap:wrap}
+.jd-role span {white-space:nowrap}
+.jd .jd-text {font-weight:590;font-size:15px;line-height:1.8;border-bottom:1px solid}
+.jd .jd-text:hover {color:var(--red)}
+.jd-spec {display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,30px)}
+.jd-boards {margin-top:clamp(42px,5.6vw * 2 / 3,86px * 2 / 3)}
+.jd .jd-boards figure,.jd .jd-spec figure {display:flex;flex-direction:column;gap:16px;justify-content:space-between;font-weight:580;font-size:15px}
+#goals {border-top:1px solid var(--line)}
+#goals .jd-boards {margin-top:clamp(32px,4vw,60px)}
+#motion-panorama {display:block;width:100%;height:auto;margin-top:clamp(24px,2.5vw,40px)}
+#flow {background:#f5f5f6}
+.jd .jd-rationale {font-size:clamp(15px,1.2vw,18px);line-height:1.8;margin-top:16px;text-wrap:balance}
+.jd #brand .jd-rationale {font-size:clamp(15px,1.2vw,17px)}
+.jd .jd-promo-head,.jd-group + .jd-group {
+  border-top:1px solid var(--line);
+  margin-top:var(--divider-space);
+  padding-top:var(--divider-space);
+}
+.jd-toolbar,.jd-group-head,.jd-ending nav,.jd-demo-bar {display:flex;justify-content:space-between;align-items:center;gap:18px}
+.jd-toolbar {margin-bottom:22px;flex-wrap:wrap}
+.jd-toolbar .jd-label {font-size:14px;letter-spacing:.09em;line-height:1.6;font-weight:650}
+.jd-toolbar>div {display:flex;gap:26px}
+.jd-group + .jd-group {border-top-color:#d7d8db}
+.jd-group-head h3 {font-size:clamp(32px,3.5vw,52px)}
+.jd-index {margin-right:.26em;font-variant-numeric:tabular-nums}
+.jd-films h4 {text-wrap:balance}
+.jd-pager {display:none}
+.jd-films {display:grid;grid-template-columns:repeat(3,1fr);gap:3.7%;margin-top:clamp(32px,3vw,48px)}
+.jd-films figure {min-width:0}
+.jd-device {display:block;position:relative;aspect-ratio:.513;width:75%;max-width:284px;margin:auto;border-radius:12.7% / 6.55%;background:white;box-shadow:0 12px 25px #0a102514,0 1px 6px #0a102509}
+.jd-device::before,.jd-device::after {position:absolute;content:"";height:.8%;top:3.4%;left:42%;width:16%;border-radius:30px;background:#eef0f2}
+.jd-device::after {top:auto;bottom:2%;height:.6%;width:26%;left:37%}
+.jd-device video {position:absolute;top:7.4%;left:3.4%;width:93.2%;height:85.1%;display:block;object-fit:contain}
+.jd-films figcaption {margin:30px auto 0;max-width:308px;width:88%}
+.jd-films p {font-size:clamp(14px,1.15vw,17px);margin-top:10px;line-height:1.73}
+#lottie {background:#18191c;color:white;--red:#ff7974;--body:#c7c8ce}
+#lottie h2 {font-size:clamp(30px,3.5vw,48px);margin-bottom:.72em}
+#lottie h2 br {display:block}
+#lottie .jd-split {align-items:center}
+.jd-lottie-benefits {margin-top:1.35em;color:#fff;font-size:clamp(16px,1.2vw,18px);line-height:1.7}
+.jd-lottie-benefits h3 {font-size:1.16em;letter-spacing:normal}
+.jd-lottie-benefits ol {margin:.7em 0 0;padding-inline-start:1.65em}
+.jd-lottie-benefits li {word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+.jd-lottie-benefits li::marker {content:counter(list-item) "、";color:#fff}
+.jd-lottie-benefits li+li {margin-top:.45em}
+.jd-spec {gap:14px}
+.jd-launch {display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(40px,7vw,104px);max-width:1040px;margin:clamp(42px,5vw * 2 / 3,48px) auto 0}
+.jd .jd-launch img {width:clamp(144px,15vw,220px);margin:0 auto clamp(24px,2.4vw,34px)}
+.jd-launch h4 {color:var(--ink);text-align:center}
+.jd-launch ol {margin:1em 0 0;padding-inline-start:1.65em;color:var(--body);font-size:clamp(15px,1.2vw,17px);line-height:1.8}
+.jd-launch li {padding-inline-start:.25em;text-wrap:pretty}
+.jd-launch li+li {margin-top:.45em}
+@media(max-width:700px) {
+  .jd-launch {grid-template-columns:1fr;max-width:460px;gap:48px}
+}
+.jd .jd-promo-head {margin-bottom:28px}
+.jd-promo {display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,1.8vw,28px)}
+.jd-promo > svg {font-family:"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:normal;text-rendering:geometricPrecision;display:block;width:100%;aspect-ratio:9/16;overflow:hidden}
+@media(max-width:960px) {
+  .jd-promo {grid-template-columns:repeat(2,1fr);max-width:720px;margin-inline:auto}
+}
+@media(max-width:520px) {
+  .jd-promo {grid-template-columns:1fr;max-width:340px;gap:24px}
+}
+.jd-ending {background:#131417;color:white}
+.jd-ending nav {padding:36px 0;font-size:16px}
+.jd-ending a:hover {color:var(--lime)}
+
+/* Inline presentation, separate from the non-interactive project images. */
+.jd-demo {padding-block:28px}
+.jd-demo-bar {justify-content:flex-start;font-size:15px;margin-bottom:16px}
+.jd-demo-bar span {font-variant-numeric:tabular-nums}
+.jd-demo-bar button:last-child {margin-left:auto}
+.jd-slides {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.jd-slides > :is(img,video) {display:block;flex:none;scroll-snap-align:start;width:100%;height:auto;aspect-ratio:16/9}
+@media(max-width:960px) {
+  .jd-ending nav {align-items:start;flex-direction:column}
+  .jd-opening .shell {min-height:490px}
+  .jd-opening p {font-size:15px}
+  .jd-split {grid-template-columns:40% 55%}
+  #lottie .jd-split {grid-template-columns:1fr 1.2fr}
+  .jd-films {gap:2.3%}
+  .jd-films h4 {font-size:clamp(16px,2.4vw,20px)}
+  .jd-device {width:85%}
+}
+@media(max-width:800px){
+  .jd-root {scroll-padding-top:138px}
+  .jd-opening {padding-top:72px}
+  .jd-opening .shell {min-height:425px}
+  .jd-opening h1 {font-size:clamp(48px,8.2vw,66px)}
+  .jd-opening p {font-size:clamp(13px,2vw,15px)}
+  .jd-split,#lottie .jd-split {grid-template-columns:1fr;gap:30px}
+  .jd-split br {display:none}
+  .jd h2 {font-size:34px}
+  #lottie h2 {font-size:33px;margin-bottom:24px}
+  .jd-label {margin-bottom:14px}
+  .jd-ending nav {font-size:14px}
+}
+@media(max-width:650px) {
+  .jd-opening .shell {grid-template-columns:auto;justify-items:start;gap:10px;padding:42px 0 40px}
+  .jd-opening h1 {font-size:clamp(52px,11vw,62px)}
+  .jd-opening p {font-size:16px;margin:18px 0 0}
+  .jd-opening .jd-art {width:min(94%,400px);justify-self:center;margin-top:12px}
+  .jd-toolbar {gap:10px;margin-bottom:18px}
+  .jd-toolbar .jd-label,.jd-toolbar .jd-text {font-size:13px}
+  .jd-toolbar>div {gap:14px}
+  .jd #goals-title {font-size:clamp(22px,6.4vw,34px)}
+  .jd .jd-rationale {margin-top:12px}
+  .jd #goals-title {text-wrap:balance}
+  .jd-group-head {gap:8px}
+  .jd-pager {display:flex;gap:8px}
+  .jd-pager button {display:grid;place-items:center;height:36px;width:36px;border-radius:50%;background:#fff;border:1px solid #ddd;font-size:18px}
+  .jd-films {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;margin:12px -18px -6px;padding:18px 18px 22px;scroll-padding-inline:18px;scrollbar-width:none}
+  .jd-films::-webkit-scrollbar {display:none}
+  .jd-films figure {flex:0 0 min(76vw,300px);scroll-snap-align:center}
+  .jd-films figure:first-child {scroll-snap-align:start}
+  .jd-films figure:last-child {scroll-snap-align:end}
+  .jd-device {width:87%;max-width:264px}
+  .jd-films figcaption {margin-top:23px;width:87%}
+  .jd-films p {font-size:15px}
+  .jd-boards figure,.jd-spec figure {font-size:14px;gap:10px}
+  .jd-group-head h3 {font-size:clamp(19px,6vw,32px)}
+  .jd-films h4 {font-size:20px}
+  .jd-demo-bar {gap:12px;font-size:14px}
+}
+@media(max-width:600px){
+  .jd-root {scroll-padding-top:120px}
+  .jd-opening {padding-top:64px}
+  .jd .case-chapters a {gap:6px;font-size:clamp(12px,3.4vw,14px)}
+  .jd .jd-split h2 {font-size:clamp(29px,8.45vw,36px)}
+  #lottie h2 {font-size:min(8.45vw,36px)}
+  .jd-split br {display:block}
+  .jd-spec {gap:10px}
+  .jd-label {font-size:13px}
+}
+@media(max-width:800px) {
+  .jd .case-chapters-inner {gap:12px}
+}
+@media(max-width:650px) {
+  .jd-root {scroll-padding-top:154px}
+  .jd .case-chapters-inner {display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+  .jd .case-chapters a {justify-content:center;min-height:44px}
+  .jd .case-chapters a[href="#details"] {grid-column:span 2}
+}
+@media(min-width:601px) and (max-width:650px) {
+  .jd-root {scroll-padding-top:162px}
+}
+@media(prefers-reduced-motion:reduce){
+  .jd * {transition:none!important;scroll-behavior:auto!important}
+}

@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="zh-CN" class="jd-root">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, noimageindex, nosnippet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c60916">
+  <meta name="description" content="京东 APP 7.0 改版中的动效设计实践。以 12 个交互动效和 Lottie 接入规范展示设计决策与跨端交付。">
+  <title>京东 APP 7.0 改版 · 刘丹的设计作品集</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261204-logo22">
+  <link rel="stylesheet" href="styles.css?v=06a4fa3ec161">
+  <link rel="stylesheet" href="editorial.css?v=4953dc685ef2">
+  <link rel="stylesheet" href="brand.css?v=20261204-logo22">
+  <link rel="stylesheet" href="jd/cover.css?v=1223-jd-coral">
+  <link rel="stylesheet" href="jd/case.css?v=cf95e6d203dd">
+  <script defer src="script.js?v=15b5a2d32ac4"></script>
+  <script defer src="jd/case.js?v=1223-default-clips"></script>
+<link rel="stylesheet" href="case-navigation.css?v=a5ab51ea4972">
+<!-- shared cover -->
+<link rel="stylesheet" href="project-jump.css?v=c5b7e99f2066">
+<script defer src="project-jump.js?v=27814f471b2e"></script>
+<link rel="stylesheet" href="home-openings.css?v=dd43586e6f7b">
+<link rel="stylesheet" href="home-cover-type.css?v=5c4e38f2f206">
+<link rel="stylesheet" href="case-opening.css?v=13cea0fd1aab">
+<!-- /shared cover -->
+</head>
+<body class="jd">
+<a class="skip-link" href="#main">跳转到主要内容</a>
+<div class="scroll-progress" aria-hidden="true"></div>
+<header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="L.DAN · 刘丹的设计作品集首页"><svg class="brand-signature" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 257.318 88.540"><path fill="currentColor" d="M38.048 78.700Q26.055 82.990 14.655 82.990Q5.725 82.990 5.048 75.730Q4.560 70.120 9.048 59.010Q11.670 52.520 17.728 39.760Q23.786 27.000 26.408 20.510Q26.897 19.300 27.774 16.660Q28.650 14.020 29.184 12.700Q29.717 11.380 30.574 9.730Q33.540 7.090 36.295 7.090Q38.955 7.090 38.780 11.050Q38.676 14.130 37.254 17.650Q34.232 25.130 27.041 39.870Q19.851 54.610 16.873 61.980Q11.629 74.960 17.994 74.960Q20.844 74.960 27.075 72.705Q33.306 70.450 36.156 70.450Q38.816 70.450 39.130 73.200Q39.381 75.400 38.048 78.700ZM60.615 77.160Q59.860 79.030 56.276 80.845Q52.693 82.660 50.793 82.660Q48.703 82.660 47.084 80.790Q45.464 78.920 46.486 76.390Q47.375 74.190 50.011 72.485Q52.648 70.780 54.738 70.780Q57.303 70.780 59.347 72.540Q61.637 74.630 60.615 77.160ZM128.961 35.910Q121.984 53.180 109.544 67.040Q94.707 83.540 80.932 83.540Q75.992 83.540 73.316 81.230Q70.476 83.320 68.576 83.320Q67.436 83.320 66.494 81.890Q67.083 75.730 71.216 65.500Q74.772 56.700 82.310 39.100Q89.848 21.500 93.404 12.700Q93.493 12.480 93.620 11.930Q93.747 11.380 93.880 11.050Q94.680 9.070 96.404 7.860Q98.128 6.650 99.838 6.650Q102.213 6.650 103.266 8.630Q104.318 10.610 102.776 13.250Q110.955 5.000 119.885 5.000Q130.715 5.000 132.688 14.460Q134.250 22.820 128.961 35.910ZM119.734 35.470Q128.800 13.030 117.400 13.030Q112.745 13.030 105.963 18.530Q100.018 23.370 96.256 29.035Q92.495 34.700 89.740 41.520L80.184 65.170Q76.007 75.510 83.512 75.510Q90.257 75.510 99.011 67.480Q106.327 60.660 111.548 51.970Q116.223 44.160 119.734 35.470ZM172.914 62.090Q170.781 67.370 166.651 67.480Q166.104 70.010 165.986 74.300Q164.913 76.720 162.676 78.260Q160.439 79.800 158.254 79.800Q156.544 79.800 154.752 78.590Q154.673 75.730 156.273 71.770Q156.673 70.780 157.523 68.910Q158.374 67.040 158.729 66.160Q158.418 66.930 155.283 66.930Q149.963 66.930 142.426 67.480Q131.709 68.140 130.318 69.350Q128.927 70.560 124.375 81.120Q122.296 83.210 120.396 83.210Q118.401 83.210 117.089 81.285Q115.776 79.360 116.665 77.160Q116.976 76.390 120.864 71.000Q125.919 63.190 136.505 47.570Q165.546 7.200 174.001 7.200Q182.266 7.200 178.109 28.540Q176.237 38.110 169.948 57.910Q172.151 58.570 172.638 59.010Q173.758 60.000 172.914 62.090ZM161.303 57.910Q172.633 19.520 169.308 19.520Q166.648 19.520 152.710 37.560Q142.715 50.540 136.094 60.110Q139.445 59.340 145.874 58.240Q151.600 57.470 161.303 57.910ZM252.013 9.510Q251.524 10.720 249.913 12.590Q247.890 15.010 247.478 15.560Q240.679 25.570 238.101 31.950L225.061 63.520Q223.011 68.360 219.161 73.420Q214.209 79.800 210.694 79.800Q205.469 79.800 204.427 69.680Q203.744 62.200 205.278 49.000Q206.559 40.420 207.746 31.840Q198.195 50.540 195.618 56.920Q189.929 71.000 190.557 73.090Q191.185 75.180 190.785 76.170Q189.941 78.260 187.396 79.855Q184.852 81.450 182.952 81.450Q180.292 81.450 181.204 74.960Q181.918 69.900 183.607 65.720Q184.363 63.850 185.947 60.165Q187.530 56.480 188.286 54.610Q190.108 50.100 194.658 41.190Q199.208 32.280 201.030 27.770L206.452 14.350Q206.541 14.130 206.576 13.690Q206.611 13.250 206.700 13.030Q207.589 10.830 210.732 9.400Q213.311 8.190 215.401 8.190Q220.246 8.190 220.869 11.820Q220.950 13.030 219.870 16.880Q219.088 19.520 218.262 22.270Q216.247 30.080 214.114 47.350Q211.687 67.700 214.537 67.700Q215.582 67.700 216.827 64.620Q217.182 63.740 217.745 61.760Q218.307 59.780 218.752 58.680L231.746 28.870Q234.742 22.160 239.074 15.670Q245.233 6.540 249.413 6.540Q250.743 6.540 252.318 8.520Q252.190 9.070 252.013 9.510Z"/></svg><span>刘丹<span class="brand-cn">设计作品集</span></span></a>
+    <nav class="main-nav" aria-label="主导航"><a href="index.html#projects">作品</a><a href="about.html">关于我<span class="nav-detail">/工作经历</span></a></nav>
+    <nav class="project-jump" aria-label="项目导航" hidden>
+        <button class="project-jump-toggle" type="button" aria-expanded="false" aria-controls="project-jump-list">
+          <svg class="project-jump-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+            <path d="M2 2h.01M8 2h.01M14 2h.01M2 8h.01M8 8h.01M14 8h.01M2 14h.01M8 14h.01M14 14h.01"/>
+          </svg>
+          项目导航
+          <svg class="project-jump-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 4-4 4 4"/></svg>
+        </button>
+        <ol id="project-jump-list" hidden>
+          <li><a href="case-design-rules.html">N 种穿搭风格模特生成</a></li>
+          <li><a href="case-multimodal.html">动态商品力表达设计系统</a></li>
+          <li><a href="case-pet-aigc.html">宠物生图 AIGC 美学标准</a></li>
+          <li><a href="case-pet-travel.html">爱宠环球旅行</a></li>
+          <li><a href="case-taobao-instant.html">淘宝小时达（闪购）</a></li>
+          <li><a href="case-vip-levels.html">88VIP大会员等级体系</a></li>
+          <li><a href="case-vip-marketing.html">88VIP营销会场工作流设计</a></li>
+          <li><a href="case-jd.html" aria-current="page">京东 APP 7.0 改版</a></li>
+          <li><a href="case-industry.html">四个行业商品表达设计能力构建</a></li>
+        </ol>
+      </nav>
+  </div></header>
+<main id="main">
+<section class="case-project-opening home-page jd-opening" aria-labelledby="jd-title">
+  <div class="projects">
+    <div id="selected-projects">
+      <div class="project-card project-secondary" id="project-jd">
+        <div class="project-art jd-cover jd-field">
+          <span class="jd-backdrop" aria-hidden="true">JD.COM</span>
+          <div class="jd-copy">
+            <div class="jd-label">JD.COM</div>
+            <h1 id="jd-title">京东 APP<br>7.0 改版</h1>
+            <p>7.0版为京东APP两年一次的全站大改版，在集团推行用户增长、体验精细化的背景下，为适应更广泛用户人群<span>喜好，</span><span>确立了三个方向—</span><span>平衡繁简、品牌驱动、生态动线。</span></p>
+          </div>
+          <span class="jd-art" aria-hidden="true">
+            <span class="jd-phone jd-rear"><img width="752" height="1336" src="jd/motion/notification.webp" alt=""></span>
+            <span class="jd-phone jd-front">
+              <video data-auto muted playsinline loop preload="none" disablepictureinpicture poster="jd/detail.webp" src="jd/motion/list-product.mp4" width="376" height="668"></video>
+              <svg class="jd-joy" viewBox="1729 54 180 98" focusable="false">
+                <defs><clipPath id="joy-mask"><path d="M1765 89 C1755 97 1723 87 1735 77 Q1747 69 1758 59 Q1763 54 1768 61 L1776 68 C1799 56 1849 67 1874 94 C1892 81 1894 99 1905 121 C1910 136 1878 133 1873 117 Q1856 140 1821 142 L1820 149 L1795 143 L1797 136 Q1765 120 1765 89Z"/></clipPath></defs>
+                <image width="1920" height="1080" href="jd/pages/11.webp" clip-path="url(#joy-mask)"/>
+              </svg>
+            </span>
+          </span>
+          <a class="project-cta" href="#overview">查看项目 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="jd-demo" class="shell jd-demo" aria-label="京东 APP 7.0 完整演示" hidden>
+    <div class="jd-demo-bar">
+      <button type="button" class="jd-text" aria-label="上一页">上一页</button>
+      <span aria-live="polite"></span>
+      <button type="button" class="jd-text" aria-label="下一页">下一页</button>
+      <button type="button" class="jd-text">收起演示</button>
+    </div>
+    <div class="jd-slides" tabindex="0" aria-label="左右切换演示页"></div>
+  </section>
+  <nav class="case-chapters" aria-label="案例目录"><div class="shell case-chapters-inner">
+    <a href="#overview"><span aria-hidden="true">01</span>项目背景</a>
+    <a href="#goals"><span aria-hidden="true">02</span>问题与目标</a>
+    <a href="#flow"><span aria-hidden="true">03</span>动效设计</a>
+    <a href="#details"><span aria-hidden="true">04</span>APP启动图标与推广视觉设计</a>
+    <a href="#reflection"><span aria-hidden="true">05</span>经验沉淀</a>
+  </div></nav>
+  <section id="overview" class="shell jd-pad" aria-labelledby="overview-title">
+    <div class="jd-split">
+      <div>
+        <div class="jd-label">01　/　项目背景</div>
+        <h2 id="overview-title">京东APP全站改版</h2>
+        <p class="jd-role">在这个项目中，我主要负责<span>「生态动线」</span><span>这个方向的设计</span>，<span>和APP 618大促</span>、<span>年货节</span><span>启动图标设计，以及V7.0</span><span>应用市场</span><span>推广视觉设计</span>。</p>
+      </div>
+      <div class="jd-background">
+        <p>2018 年，京东主站 App 围绕「平衡繁简」「品牌驱动」「生态动线」三个方向改版。团队统一了文字、颜色和通用组件的样式。我的工作重点是定义这些界面在切换和操作时如何变化。</p>
+        <p>通过操作反馈、页面转场和控件三类动效表达，完成 V7.0 版本全站动效升级。同时我还主导了 Lottie 在京东 App 的推广与应用，制定了从设计制作到开发接入的动效规范。</p>
+      </div>
+    </div>
+    <div class="jd-boards">
+      <figure><img src="jd/pages/03.webp" width="1920" height="1080" alt="颜色与字体、导航、操作及提示通用组件" loading="lazy"></figure>
+    </div>
+  </section>
+  <section id="goals" class="jd-pad" aria-labelledby="goals-title">
+    <div class="shell">
+      <div class="jd-label">02　/　问题与目标</div>
+      <h2 id="goals-title">动效升级的意义</h2>
+      <div class="jd-boards">
+        <figure><img src="jd/pages/04.webp" width="1920" height="1080" alt="操作可视、场景过渡、层级指示与情感渲染" loading="lazy"></figure>
+        <video id="motion-panorama" data-auto src="jd/pages/08.mp4?v=1223-edge" poster="jd/pages/08.webp" width="1920" height="1080" aria-label="京东 APP 7.0 动效全景" muted playsinline loop preload="none" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video>
+      </div>
+    </div>
+  </section>
+  <section id="flow" class="jd-pad" aria-labelledby="flow-title">
+    <div class="shell" id="motion">
+      <div class="jd-toolbar">
+        <h2 id="flow-title" class="jd-label">03　/　动效设计</h2>
+      </div>
+      <article class="jd-group" id="operation" aria-labelledby="operation-title">
+        <div class="jd-group-head">
+          <h3 id="operation-title"><span class="jd-index">1.</span>操作可视化动效案例</h3>
+          <div class="jd-pager"><button type="button" aria-label="操作可视化动效案例，上一段" disabled>←</button><button type="button" aria-label="操作可视化动效案例，下一段">→</button></div>
+        </div>
+        <p class="jd-rationale">让反馈紧随用户的操作，直观呈现商品去向、浏览进度和评分结果。</p>
+        <div class="jd-films">
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/quick-add.mp4" poster="jd/motion/quick-add.webp" muted playsinline loop preload="none" aria-label="列表加购 · 商品入车" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>列表加购 · 商品入车</h4><p>点击加购后，商品缩略图从当前行飞向右下角的购物车，用户可以顺着轨迹确认加购结果。</p></figcaption>
+          </figure>
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/page-number.mp4" poster="jd/motion/page-number.webp" muted playsinline loop preload="none" aria-label="列表滚动 · 页码与置顶" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>列表滚动 · 页码与置顶</h4><p>滚动时显示当前页码，停下后原位切换为置顶箭头，方便用户回到列表顶部。</p></figcaption>
+          </figure>
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/rating.mp4" poster="jd/motion/rating.webp" muted playsinline loop preload="none" aria-label="用户评价 · 星级反馈" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>用户评价 · 星级反馈</h4><p>星星随评分依次点亮。选中第五颗星时，星光向外散开，突出满分反馈。</p></figcaption>
+          </figure>
+        </div>
+      </article>
+      <article class="jd-group" id="transition" aria-labelledby="transition-title">
+        <div class="jd-group-head">
+          <h3 id="transition-title"><span class="jd-index">2.</span>场景过渡案例</h3>
+          <div class="jd-pager"><button type="button" aria-label="场景过渡案例，上一段" disabled>←</button><button type="button" aria-label="场景过渡案例，下一段">→</button></div>
+        </div>
+        <p class="jd-rationale">切换场景时，保持用户关注的商品或操作入口可见，让视线自然过渡到下一步。</p>
+        <div class="jd-films">
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/list-product.mp4" poster="jd/motion/list-product.webp" muted playsinline loop preload="none" aria-label="列表到商详 · 主图放大" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>列表到商详 · 主图放大</h4><p>选中的耳机从列表缩略图放大为详情页主图。列表文字原位淡出，价格和操作区随后出现。</p></figcaption>
+          </figure>
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/search.mp4" poster="jd/motion/search.webp" muted playsinline loop preload="none" aria-label="进入搜索 · 输入框移位" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>进入搜索 · 输入框移位</h4><p>搜索框移动到页面顶部，热搜词和键盘随后出现。用户的视线始终能跟随输入位置。</p></figcaption>
+          </figure>
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/add-to-cart.mp4?v=1223-edge" poster="jd/motion/add-to-cart.webp?v=1223-edge" muted playsinline loop preload="none" aria-label="详情加购 · 规格浮层" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>详情加购 · 规格浮层</h4><p>规格浮层从底部展开，商品页保留在背景中。确认加购后，浮层收起，商品缩略图飞向底栏购物车。</p></figcaption>
+          </figure>
+        </div>
+      </article>
+      <article class="jd-group" id="hierarchy" aria-labelledby="hierarchy-title">
+        <div class="jd-group-head" id="decisions">
+          <h3 id="hierarchy-title"><span class="jd-index">3.</span>层级指示案例</h3>
+          <div class="jd-pager"><button type="button" aria-label="层级指示案例，上一段" disabled>←</button><button type="button" aria-label="层级指示案例，下一段">→</button></div>
+        </div>
+        <p class="jd-rationale">用动效标明页面之间的返回路径、同级栏目的切换方向，以及局部内容与列表的关系。</p>
+        <div class="jd-films">
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/grid-product.mp4" poster="jd/motion/grid-product.webp" muted playsinline loop preload="none" aria-label="商详返回 · 原路缩回" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>商详返回 · 原路缩回</h4><p>返回双列列表时，半身裙缩回原来的位置，帮助用户接着浏览刚才看到的商品。</p></figcaption>
+          </figure>
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/product-tabs.mp4" poster="jd/motion/product-tabs.webp" muted playsinline loop preload="none" aria-label="商详标签 · 当前位置" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>商详标签 · 当前位置</h4><p>切换栏目时，指示线前端先向目标标签伸展，后端随后收拢，标明当前选中的栏目。</p></figcaption>
+          </figure>
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/price-alert.mp4" poster="jd/motion/price-alert.webp" muted playsinline loop preload="none" aria-label="购物车 · 提示条收起" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>购物车 · 提示条收起</h4><p>降价提示条收起时，下方商品列表同步上移，填补提示条腾出的空间，保持商品之间的相对位置不变。</p></figcaption>
+          </figure>
+        </div>
+      </article>
+      <article class="jd-group" id="emotion" aria-labelledby="emotion-title">
+        <div class="jd-group-head">
+          <h3 id="emotion-title"><span class="jd-index">4.</span>情感渲染案例</h3>
+          <div class="jd-pager"><button type="button" aria-label="情感渲染案例，上一段" disabled>←</button><button type="button" aria-label="情感渲染案例，下一段">→</button></div>
+        </div>
+        <p class="jd-rationale">根据用户在等待、收到消息和遇到异常时的感受，调整动效节奏与品牌表达的强度。</p>
+        <div class="jd-films">
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/joy-loading.mp4" poster="jd/motion/joy-loading.webp" muted playsinline loop preload="none" aria-label="品牌加载 · 轮廓循环" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>品牌加载 · 轮廓循环</h4><p>圆点沿京东 JOY 的轮廓循环运动，既提示加载仍在进行，也让等待过程带有品牌辨识度。</p></figcaption>
+          </figure>
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/notification.mp4" poster="jd/motion/notification.webp" muted playsinline loop preload="none" aria-label="首页消息 · 表情切换" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>首页消息 · 表情切换</h4><p>首页右上角的消息图标短暂变成笑脸，吸引用户注意。动作结束后，红点保留未读提示。</p></figcaption>
+          </figure>
+          <figure>
+            <span class="jd-device"><video data-auto src="jd/motion/order-retry.mp4" poster="jd/motion/order-retry.webp" muted playsinline loop preload="none" aria-label="订单异常 · 克制提醒" controls controlslist="nofullscreen nodownload noremoteplayback" disablepictureinpicture></video></span>
+            <figcaption><h4>订单异常 · 克制提醒</h4><p>提交失败时保留订单内容和提交按钮，用短暂浮现的提示说明网络异常，引导用户重试。</p></figcaption>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="details" class="jd-pad" aria-labelledby="details-title">
+    <div class="shell">
+      <div class="jd-toolbar">
+        <h2 id="details-title" class="jd-label">04　/　APP启动图标与推广视觉设计</h2>
+      </div>
+      <div id="brand">
+        <h3>京东年货节与 618 启动图标</h3>
+        <p class="jd-rationale">此外，我负责当年的京东年货节与 618 启动图标的视觉设计。两版在保留高识别度的 JOY 形象的基础上，通过不同的创意与图形组合，传递节日氛围与情绪。</p>
+        <div class="jd-launch">
+          <figure>
+            <img src="jd/new-year.webp" width="600" height="600" loading="lazy" alt="京东年货节启动图标，JOY 从金色封边的红包中探出头">
+            <figcaption>
+              <h4>设计亮点</h4>
+              <ol>
+                <li>春节红包形象与应用图标的融合</li>
+                <li>场景创意与品牌形象融入：Joy从红包里蹦出，带给用户惊喜。</li>
+                <li>字体与点缀图形等传统文化元素的设计与组合。</li>
+                <li>渐变的多层次运用突出立体感，烘托视觉焦点。</li>
+              </ol>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="jd/618.webp" width="600" height="600" loading="lazy" alt="京东 618 启动图标，JOY、白色手写数字和多彩圆球">
+            <figcaption>
+              <h4>设计亮点</h4>
+              <ol>
+                <li>定位在JOY形象 + 圆球符号，构图层面稳重与活力兼得。</li>
+                <li>圆球符号冷暖交替的配色及多彩递进的背景诠释大促节日的活力和多元。</li>
+                <li>圆球与618形成组合，突显大促主题，体现平台大促及购买的营销氛围语境，强化记忆点。</li>
+              </ol>
+            </figcaption>
+          </figure>
+        </div>
+        <h3 id="market" class="jd-promo-head">V7.0 应用市场推广设计</h3>
+        <div class="jd-promo">
+  <svg viewBox="0 0 605 1080" role="img" aria-label="京东 V7.0 推广海报，温暖从心起航，乐享常在京东" preserveAspectRatio="xMidYMid slice">
+    <defs><image id="jd-market-source" href="jd/market-source.webp" width="1920" height="1080"/>
+<linearGradient id="jdm-red" x1=".5" y1="0" x2=".5" y2="1">
+  <stop stop-color="#e93324"/><stop offset=".3" stop-color="#e83237"/><stop offset=".56" stop-color="#e73553"/><stop offset=".75" stop-color="#e95754"/><stop offset=".99" stop-color="#ed8460"/>
+</linearGradient>
+<linearGradient id="jdm-ball" x1="30%" y1="0" x2="65%" y2="100%">
+  <stop stop-color="#f29e63"/><stop offset=".56" stop-color="#ec624e"/><stop offset="1" stop-color="#e73537"/>
+</linearGradient>
+<linearGradient id="jdm-orb" x1="12%" y1="6%" x2="72%" y2="96%">
+  <stop stop-color="#ef915f"/><stop offset=".7" stop-color="#e94041"/><stop offset="1" stop-color="#e63236"/>
+</linearGradient>
+<linearGradient id="jdm-corner" x1="30%" y1="0" x2="65%" y2="100%">
+  <stop stop-color="#f29e63"/><stop offset=".6" stop-color="#ed7a58"/><stop offset="1" stop-color="#e8363a"/>
+</linearGradient>
+<radialGradient id="jdm-glow">
+  <stop stop-color="#ff9964" stop-opacity=".22"/><stop offset="1" stop-color="#f9694e" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="jdm-card" x1=".5" y1="0" x2=".5" y2="1">
+  <stop stop-color="#e73338"/><stop offset=".24" stop-color="#eb4b42"/><stop offset=".43" stop-color="#e94747"/><stop offset=".73" stop-color="#ec805c"/><stop offset=".88" stop-color="#ec805c"/><stop offset="1" stop-color="#ed8460"/>
+</linearGradient>
+<linearGradient id="jdm-gold" x1=".5" y1="0" x2=".5" y2="1">
+  <stop stop-color="#f7e577"/><stop offset="1" stop-color="#ed9a48"/>
+</linearGradient>
+<filter id="jdm-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="jdm-shadow" x="-55%" y="-55%" width="210%" height="220%"><feGaussianBlur stdDeviation="23"/></filter>
+<g id="jdm-background">
+  <rect width="605" height="1080" fill="url(#jdm-red)"/>
+  <circle cx="78" cy="36" r="145" fill="url(#jdm-corner)" filter="url(#jdm-soft)"/>
+  <circle cx="623" cy="780" r="58" fill="url(#jdm-ball)" filter="url(#jdm-soft)"/>
+</g>
+<g id="jdm-left-orb">
+  <circle cx="48" cy="744" r="122" fill="#ca2109" opacity=".46" filter="url(#jdm-shadow)"/>
+  <circle cx="28" cy="702" r="122" fill="url(#jdm-ball)"/>
+</g>
+<g id="jdm-right-orb">
+  <circle cx="557" cy="473" r="73" fill="#c62319" opacity=".52" filter="url(#jdm-shadow)"/>
+  <circle cx="565" cy="448" r="73" fill="url(#jdm-orb)"/>
+</g>
+<radialGradient id="jdm-cheek">
+  <stop stop-color="#ffbdc9"/><stop offset="1" stop-color="#ffbec9" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="jdm-fur" cx=".48" cy=".86" r=".65">
+  <stop stop-color="#d8d4d2"/><stop offset=".55" stop-color="#efeeec"/><stop offset="1" stop-color="white"/>
+</radialGradient>
+<linearGradient id="jdm-ear" x1=".2" y1=".2" x2=".9" y2=".7">
+  <stop stop-color="white"/><stop offset=".75" stop-color="#faf9f7"/><stop offset="1" stop-color="#e9e6e5"/>
+</linearGradient>
+<radialGradient id="jdm-nose" cx=".2" cy=".23" r=".85">
+  <stop stop-color="#707070"/><stop offset=".29" stop-color="#3d3c3c"/><stop offset="1" stop-color="#181616"/>
+</radialGradient>
+<radialGradient id="jdm-finger" cx=".45" cy=".38" r=".6">
+  <stop stop-color="white"/><stop offset=".6" stop-color="#fbf9f8"/><stop offset="1" stop-color="#f0e4df"/>
+</radialGradient>
+<linearGradient id="jdm-neck"><stop stop-color="#f15945"/><stop offset="1" stop-color="#ff857d"/></linearGradient>
+<g id="jdm-phone">
+  <rect x="63" y="193" width="478" height="777" rx="69" fill="#c92514" opacity=".64" filter="url(#jdm-shadow)"/>
+  <rect x="71" y="148" width="466" height="793" rx="68" fill="#f7d7d4"/>
+  <rect x="76" y="154" width="456" height="781" rx="64" fill="white" filter="url(#jdm-soft)"/>
+  <rect x="256" y="186.5" width="96" height="8.5" rx="4.25" fill="#ebeaea"/>
+  <g transform="translate(405 46)">
+    <path d="M49 24Q81 6 128 32T172 117Q145 122 102 117L81 105Q71 92 48 88Z" fill="#94180b" opacity=".36" filter="url(#jdm-shadow)"/>
+    <path d="M78 81L105 87 100 104 74 98Z" fill="url(#jdm-neck)"/>
+    <path fill="#fff5f3" d="M39 90Q54 89 87 98C106 103 118 104 124 138Q110 108 51 108Z"/>
+    <path fill="url(#jdm-ear)" d="M58 27L48 13Q42 7 35 14Q27 22 14 30C7 35 14 46 27 47Q37 49 50 41Z"/>
+    <path fill="url(#jdm-ear)" d="M149 51Q158 47 163 44Q172 41 175 52Q178 62 185 75C191 93 160 87 151 70Z"/>
+    <path fill="url(#jdm-fur)" d="M46 34C50 12 93 13 120 23C147 32 167 53 151 74C138 94 115 101 79 89C58 82 42 59 46 34Z"/>
+    <circle cx="55" cy="39" r="10.5" fill="url(#jdm-cheek)"/><circle cx="146" cy="61" r="10.5" fill="url(#jdm-cheek)"/>
+    <ellipse fill="url(#jdm-nose)" cx="104.8" cy="35.3" rx="15.3" ry="4.7" transform="rotate(16 104.8 35.3)"/>
+    <g fill="#1b0c0e">
+      <ellipse cx="65" cy="25" rx="5.5" ry="1.65" transform="rotate(-39 65 25)"/>
+      <ellipse cx="144.6" cy="46.4" rx="5.25" ry="1.68" transform="rotate(68 144.6 46.4)"/>
+      <path d="M54.6 38C56 81 126 95 147 62Q146.7 60.8 145.2 62.5C124 90 60 76 55.8 38Q55 36 54.6 38Z"/>
+    </g>
+    <circle cx="40" cy="105" r="14.5" fill="#ee8f8e" opacity=".5" filter="url(#jdm-soft)"/>
+    <circle cx="40" cy="102" r="12.2" fill="url(#jdm-finger)"/>
+  </g>
+</g>
+<g id="jdm-status" font-size="8.3" font-weight="500">
+  <path d="M4 10V7H6V10ZM7 10V6H9V10ZM10 10V4H12V10ZM13 10V2.8H15V10Z"/>
+  <text x="17" y="10" textLength="33.4" lengthAdjust="spacingAndGlyphs">中国移动</text>
+  <path d="M54.5 5.5Q59 1.4 63.5 5.5M56 7Q59 4.3 62 7M57.7 8.4Q59 7.2 60.3 8.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="59" cy="9.4" r=".76"/>
+  <text x="137.1" y="10" text-anchor="middle" font-weight="600">上午6:18</text>
+  <text x="253.1" y="10" text-anchor="end">100%</text>
+  <rect x="255" y="3.7" width="15.2" height="6.7" rx="1.5" fill="none" stroke="currentColor" stroke-width=".52" opacity=".6"/>
+  <rect x="256" y="4.7" width="13.2" height="4.7" rx=".5"/>
+  <rect x="271" y="5.5" width=".9" height="3" opacity=".65"/>
+</g>
+<linearGradient id="jdm-rim">
+  <stop stop-color="#f9e5e4"/><stop offset=".04" stop-color="#fff"/><stop offset=".96" stop-color="#fff"/><stop offset="1" stop-color="#f9e5e4"/>
+</linearGradient>
+<linearGradient id="jdm-brass" x1=".2" y1="0" x2=".4" y2="1">
+  <stop stop-color="#785426"/><stop offset="1" stop-color="#a6743b"/>
+</linearGradient>
+<linearGradient id="jdm-title" x1=".15" y1=".2" x2=".78" y2="1">
+  <stop stop-color="white"/><stop offset=".66" stop-color="#fff"/><stop offset="1" stop-color="white" stop-opacity=".44"/>
+</linearGradient></defs>
+    <defs>
+  <linearGradient id="jdm-icon-border" x1=".5" y1="0" x2=".5" y2="1">
+    <stop stop-color="#ef9a73"/><stop offset="1" stop-color="#ef6961"/>
+  </linearGradient>
+  <linearGradient id="jdm-icon-red" x1=".5" y1="0" x2=".5" y2="1">
+    <stop stop-color="#e44f2a"/><stop offset="1" stop-color="#df3f2e"/>
+  </linearGradient>
+  <linearGradient id="jdm-icon-coat" x1=".6" y1=".1" x2=".4" y2=".95">
+    <stop stop-color="#fcfbfa"/><stop offset=".63" stop-color="#d9d5d5"/><stop offset="1" stop-color="#c6c4c5"/>
+  </linearGradient>
+  <linearGradient id="jdm-letter-v" x1=".66" y1=".24" x2=".3" y2="1">
+    <stop stop-color="white"/><stop offset="1" stop-color="#ffd1cd" stop-opacity=".6"/>
+  </linearGradient>
+  <linearGradient id="jdm-letter-seven">
+    <stop stop-color="white"/><stop offset="1" stop-color="#ffdfdc" stop-opacity=".25"/>
+  </linearGradient>
+  <linearGradient id="jdm-letter-o" x1=".5" y1="1" x2=".5" y2="0">
+    <stop stop-color="white"/><stop offset="1" stop-color="#fff" stop-opacity=".14"/>
+  </linearGradient>
+</defs>
+<use href="#jdm-background"/>
+<use href="#jdm-phone"/>
+<rect x="91" y="224" width="426" height="858" rx="4" fill="url(#jdm-card)"/>
+<ellipse cx="304" cy="445" rx="218" ry="225" fill="url(#jdm-glow)"/>
+<g transform="translate(230 324)">
+  <rect width="148" height="148" rx="36" fill="url(#jdm-icon-border)"/>
+  <rect x="5" y="5" width="138" height="138" rx="31" fill="url(#jdm-icon-red)"/>
+  <path fill="url(#jdm-icon-coat)" d="M77 65 66 80Q57 84 55 77Q53 86 64 86L56 96H59L66 88V96H69Q75 78 77 96H80V65Z"/>
+  <path fill="#aa2725" d="M74 68Q78 70 82 68V70Q78 72 74 70Z"/>
+  <path fill="url(#jdm-icon-coat)" d="M44 44Q38 61 28 62Q23 62 28 52L33 38Q34 34 38 38L45 41Z"/>
+  <path fill="#fafafa" d="M27 56Q32 46 33 39C34 35 37 37 43 40L42 42 35 39Q31 54 27 56Z"/>
+  <path fill="url(#jdm-icon-coat)" d="M42 42C50 30 76 20 99 23C117 24 117 32 111 47Q101 70 79 69Q55 68 42 48Z"/>
+  <path d="M111 48C100 56 79 54 73 44" stroke="#171415" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+  <circle cx="75.5" cy="34" r="2.55" fill="#1f1819"/>
+  <ellipse cx="103.5" cy="28" rx="7.4" ry="2.9" fill="url(#jdm-nose)" transform="rotate(-5 103.5 28)"/>
+  <path fill="white" fill-rule="evenodd" d="M43 110H56V108H60V110H73V112H43ZM44 114H72V122H60V128Q60 134 53 134V132Q56 132 56 129V122H44ZM48 116V120H68V116ZM46 125H50L45 134H43ZM66 125H70L73 134H71ZM84 108H88L87 110H107V112H86L83 120H90V116H94V120H106V122.5H94V129Q94 134 87 134V132Q90 132 90 129V122.5H78L82 112H76V110H83ZM80 125H84L79 134H77ZM100 125H104L107 134H105Z"/>
+</g>
+<rect x="155" y="518" width="305" height="120" rx="44" fill="#e22043" opacity=".32" filter="url(#jdm-shadow)"/>
+<g transform="translate(163 539)">
+  <g fill="#ffdfd5" opacity=".4">
+    <path d="M11 0H29Q32 0 33 4L53 61 72 4Q73 0 76 0H90Q94 0 92 5L65 85Q64 89 61 89H43Z"/>
+    <path d="M120 0H180Q183 0 183 3V15L149 85Q148 89 144 89H129L163 17H120Z"/>
+    <rect x="176" y="66" width="23" height="22" rx="2"/>
+    <rect x="225" y="9" width="48" height="69" rx="24" stroke="#ffdfd5" stroke-width="19" fill="none"/>
+  </g>
+  <path d="M33 76 60 3Q61 0 64 0H80Q84 0 82 4L51 89H32Z" fill="url(#jdm-letter-v)"/>
+  <path fill="white" d="M2 0H19Q22 0 23 3L51 89H33Q30 89 29 85L.5 4Q-1 0 2 0Z"/>
+  <rect x="112" width="49" height="18.5" rx="1.8" fill="url(#jdm-letter-seven)"/>
+  <path fill="white" d="M160 0H170Q172 0 172 3V16L138 86Q137 89 134 89H117Q114 89 115.5 85Z"/>
+  <rect x="168" y="66" width="23" height="22" rx="2.5" fill="url(#jdm-letter-v)"/>
+  <path d="M205 40V55A34 34 0 0 0 273 55V40H254V55A15 15 0 0 1 224 55V40Z" fill="url(#jdm-letter-o)"/>
+  <path d="M205 44V32A34 34 0 0 1 273 32V44Q273 47 270 47H257Q254 47 254 44V32A15 15 0 0 0 224 32V44Q224 47 221 47H208Q205 47 205 44Z" fill="white"/>
+</g>
+<rect x="282" y="714" width="44" height="6.5" fill="#f6e578"/>
+<g text-anchor="middle" font-weight="600" fill="white">
+  <g font-size="23" letter-spacing="5">
+    <text x="306" y="785">温暖从心起航</text>
+    <text x="306" y="822">乐享常在京东</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" letter-spacing="2.7" font-weight="700">
+    <text x="304" y="899" textLength="172" lengthAdjust="spacingAndGlyphs">WARM FROM THE HEART</text>
+    <text x="304" y="923">&amp;</text>
+    <text x="304" y="946" textLength="98" lengthAdjust="spacingAndGlyphs">HAPPY IN JD</text>
+  </g>
+</g>
+<use href="#jdm-left-orb"/>
+<use href="#jdm-right-orb"/>
+  </svg>
+  <svg viewBox="0 0 394 700" role="img" aria-label="首页新体验，千人千面推你所想" preserveAspectRatio="xMidYMid slice">
+  <defs>
+
+    <g id="jdm-home-heading" font-size="35.5" font-weight="650"><text x="69" y="96" fill="url(#jdm-title)">首</text><text x="109.4" y="96" fill="url(#jdm-title)">页</text><text x="149.8" y="96" fill="url(#jdm-title)">新</text><text x="190.2" y="96" fill="url(#jdm-title)">体</text><text x="230.6" y="96" fill="url(#jdm-title)">验</text></g>
+  </defs>
+  <use href="#jdm-background" transform="scale(.652 .652)"/>
+  <rect x="46.5" y="68" width="6.1" height="63.5" rx="3" fill="url(#jdm-gold)"/>
+  <use href="#jdm-home-heading" x="3.3" opacity=".23"/>
+  <use href="#jdm-home-heading"/>
+  <text x="70" y="130.3" font-size="18" font-weight="600" letter-spacing="4.9" fill="white">千人千面推你所想</text>
+  <use href="#jdm-phone" transform="translate(-.1 110) scale(.648)"/>
+  <rect x="46" y="645" width="302" height="56" fill="url(#jdm-rim)"/>
+  <image href="jd/market-home.webp" x="60" y="262" width="274" height="438" preserveAspectRatio="xMidYMin slice"/>
+  <use href="#jdm-left-orb" transform="translate(-11.7 70.4) scale(.582)"/>
+  <use href="#jdm-right-orb" transform="translate(.64 57.7) scale(.655)"/>
+</svg>
+  <svg viewBox="0 0 394 700" role="img" aria-label="商品详情页，开启购物新视界" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <clipPath id="jdm-product-viewport"><rect x="519" y="452" width="275" height="438"/></clipPath>
+    <g id="jdm-product-heading" font-size="35.5" font-weight="650"><text x="69" y="96" fill="url(#jdm-title)">商</text><text x="109.4" y="96" fill="url(#jdm-title)">品</text><text x="149.8" y="96" fill="url(#jdm-title)">详</text><text x="190.2" y="96" fill="url(#jdm-title)">情</text><text x="230.6" y="96" fill="url(#jdm-title)">页</text></g>
+  </defs>
+  <use href="#jdm-background" transform="scale(.652 .652)"/>
+  <rect x="46.5" y="68" width="6.1" height="63.5" rx="3" fill="url(#jdm-gold)"/>
+  <use href="#jdm-product-heading" x="3.3" opacity=".23"/>
+  <use href="#jdm-product-heading"/>
+  <text x="70" y="130.3" font-size="18" font-weight="600" letter-spacing="4.9" fill="white">开启购物新视界</text>
+  <use href="#jdm-phone" transform="translate(-.1 110) scale(.648)"/>
+  <rect x="46" y="645" width="302" height="56" fill="url(#jdm-rim)"/>
+  <g transform="translate(-459 -190)" clip-path="url(#jdm-product-viewport)">
+    <use href="#jd-market-source"/>
+    <rect x="519" y="452" width="275" height="14" fill="#fefefe"/>
+    <use href="#jdm-status" x="519" y="452" color="#191919" fill="#191919"/>
+    <g fill="#272628" font-weight="500">
+  <path fill="#fefefe" d="M523 468h28v30h-28zM737 469h54v27h-54zM523 731h268v107H523zM522 845h270v30H522z"/>
+  <g fill="#bababb">
+    <circle cx="537" cy="482" r="10.65"/><circle cx="750.2" cy="482" r="10.65"/><circle cx="776" cy="482" r="10.65"/>
+  </g>
+  <g fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M539.5 476.6 534 482l5.5 5.4M748.3 477.4h-2.7q-1 0-1 1v7.3q0 1.5 1.3 1.5h8.4q1 0 1-1.4V483"/>
+    <path d="M749 483q0-5.1 6-5.1m-2-1.8 2.5 1.8-2.5 2" stroke-width="1.25"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="771.5" cy="482" r="1.05"/><circle cx="776" cy="482" r="1.05"/><circle cx="780.5" cy="482" r="1.05"/>
+  </g>
+  <text x="525" y="755.5" fill="#e83016" font-size="11.5" font-weight="700">¥<tspan font-size="18">860</tspan>.00</text>
+  <g fill="none" stroke="#222" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M739 744.7a7.2 7.2 0 1 1 2 3.2v2 M743 741l3 4 3-4m-3 4v3m-2-3h4m-4 1.75h4"/>
+    <path d="M778 748.9l-1.5 1q-6-3-6.8-7.5c-.3-5.1 5.2-6.6 7.3-3.1 3.7-4.5 9-1.1 7 5M782 746v4m-2-2h4"/>
+  </g>
+  <g font-size="6.9" text-anchor="middle"><text x="746" y="761.2">降价通知</text><text x="777" y="761.2">关注</text></g>
+  <rect x="525" y="769.5" width="23.4" height="11.6" rx="5.5" fill="#e8432b"/>
+  <text x="536.7" y="779" font-size="8.2" fill="white" text-anchor="middle">自营</text>
+  <g font-size="11.8" font-weight="600">
+    <text x="551.6" y="780" textLength="230" lengthAdjust="spacingAndGlyphs">SK-II“大红瓶”冻龄护肤套装（微肌因修护精</text>
+    <text x="525" y="794.2" textLength="225" lengthAdjust="spacingAndGlyphs">华霜50g）（补水保湿 面部精华 淡化细纹）</text>
+  </g>
+  <text x="525" y="812" font-size="9.8">【官方授权 日本进口】</text>
+  <g font-size="9.6" fill="#e23927" font-weight="400">
+    <text x="623.5" y="812" textLength="164" lengthAdjust="spacingAndGlyphs">冻龄“大红瓶”，紧致淡纹，绽现年轻光</text>
+    <text x="525" y="824.7" textLength="257" lengthAdjust="spacingAndGlyphs">采！尊享“神仙水”体验装，白条支付更享6期免息。查看详情</text>
+    <path d="M623 813h165M525 826h257" stroke="#e23927" stroke-width=".6"/>
+  </g>
+  <text x="525" y="863" font-size="9.8" fill="#888">白条<tspan fill="#292929" x="550">白条支付6期免息，12期息费5折</tspan></text>
+  <circle cx="781.5" cy="859.4" r="1.5"/><circle cx="776" cy="859.4" r=".6"/><circle cx="787" cy="859.4" r=".6"/>
+</g>
+<g>
+  <defs>
+    <linearGradient id="jdm-product-player"><stop stop-color="#f3b5a5"/><stop offset=".16" stop-color="#fefefe"/></linearGradient>
+    <linearGradient id="jdm-video" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".67"/></linearGradient>
+    <linearGradient id="jdm-label" gradientUnits="userSpaceOnUse" x1="610" x2="695"><stop stop-color="#e34854"/><stop offset=".13" stop-color="#b2322d"/><stop offset=".43" stop-color="#4e1517"/><stop offset=".63" stop-color="#4b1516"/><stop offset=".83" stop-color="#d63738"/><stop offset="1" stop-color="#e84b52"/></linearGradient>
+    <radialGradient id="jdm-shade"><stop offset="0" stop-color="#5f1616"/><stop offset="1" stop-color="#872320" stop-opacity="0"/></radialGradient>
+    <filter id="jdm-soften"><feGaussianBlur stdDeviation="2.4"/></filter>
+  </defs>
+  <path d="M610 585H695V636H610Z" fill="url(#jdm-label)" filter="url(#jdm-soften)"/>
+  <path d="M622 583.5H681V607H622Z" fill="url(#jdm-label)"/>
+  <path d="M611 605H695V636H611Z" fill="url(#jdm-shade)"/>
+  <g fill="white" text-anchor="middle">
+    <text x="653.5" y="605.4" font-family="Times New Roman,serif" font-size="29" letter-spacing="-1.7" textLength="51" lengthAdjust="spacingAndGlyphs">SK-II</text>
+    <text font-family="Arial,sans-serif" x="654" y="620.3" font-size="7.7" font-weight="700" letter-spacing="1.45">R.N.A.POWER</text>
+    <path stroke="#fff" stroke-width=".4" d="M619 624h69"/>
+    <text x="654" y="632.5" font-family="Arial,sans-serif" font-size="6.2" letter-spacing=".72">RADICAL NEW AGE</text>
+  </g>
+  <rect x="519" y="695" width="275" height="33" fill="url(#jdm-product-player)"/>
+  <rect x="519" y="695" width="275" height="33" fill="url(#jdm-video)"/>
+  <path d="M528 706l9 6-9 7Z" fill="none" stroke="#fff" stroke-width=".75"/>
+  <text x="542" y="716.4" font-size="10.5" font-family="Arial" fill="white">00:05<tspan x="741">00:20</tspan></text>
+  <g stroke-linecap="round"><path d="M576 712.5H738" stroke="#fff" stroke-opacity=".66" stroke-width="3"/><path d="M576 712.5H615" stroke="#ff693b" stroke-width="2.5"/></g>
+  <circle cx="615" cy="712.5" r="4.4" fill="white" stroke="#e43c2d" stroke-width="1.1"/>
+  <g fill="none" stroke="white" stroke-width="1.15">
+    <path id="jdm-expand" d="M773 709v-3h3m-3 0 4 4"/>
+    <use href="#jdm-expand" transform="translate(1560 0) scale(-1 1)"/>
+    <use href="#jdm-expand" transform="translate(0 1426) scale(1 -1)"/>
+    <use href="#jdm-expand" transform="translate(1560 1426) scale(-1 -1)"/>
+  </g>
+</g>
+  </g>
+  <use href="#jdm-left-orb" transform="translate(-11.7 70.4) scale(.582)"/>
+  <use href="#jdm-right-orb" transform="translate(.64 57.7) scale(.655)"/>
+</svg>
+  <svg viewBox="0 0 394 700" role="img" aria-label="商品结算页，清爽体验化繁为简" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <clipPath id="jdm-checkout-viewport"><rect x="933" y="452" width="274" height="438"/></clipPath>
+    <g id="jdm-checkout-heading" font-size="35.5" font-weight="650"><text x="69" y="96" fill="url(#jdm-title)">商</text><text x="109.4" y="96" fill="url(#jdm-title)">品</text><text x="149.8" y="96" fill="url(#jdm-title)">结</text><text x="190.2" y="96" fill="url(#jdm-title)">算</text><text x="230.6" y="96" fill="url(#jdm-title)">页</text></g>
+  </defs>
+  <use href="#jdm-background" transform="scale(.652 .652)"/>
+  <rect x="46.5" y="68" width="6.1" height="63.5" rx="3" fill="url(#jdm-gold)"/>
+  <use href="#jdm-checkout-heading" x="3.3" opacity=".23"/>
+  <use href="#jdm-checkout-heading"/>
+  <text x="70" y="130.3" font-size="18" font-weight="600" letter-spacing="4.9" fill="white">清爽体验化繁为简</text>
+  <use href="#jdm-phone" transform="translate(-.1 110) scale(.648)"/>
+  <rect x="46" y="645" width="302" height="56" fill="url(#jdm-rim)"/>
+  <g transform="translate(-873 -190)" clip-path="url(#jdm-checkout-viewport)">
+    <use href="#jd-market-source"/>
+    <rect x="933" y="452" width="274" height="14" fill="#fefefe"/>
+    <use href="#jdm-status" x="933" y="452" color="#191919" fill="#191919"/>
+    <g fill="#282627" font-size="10" font-weight="500">
+  <defs>
+    <radialGradient id="jdm-checkout-shadow" gradientUnits="userSpaceOnUse" cx="883.5" cy="694.5" r="100">
+      <stop offset=".64" stop-color="#efa4a4"/>
+      <stop offset=".7" stop-color="#f4bebe"/>
+      <stop offset=".76" stop-color="#f7d6d6"/>
+      <stop offset=".83" stop-color="#fbebea"/>
+      <stop offset=".9" stop-color="#fdf7f7"/>
+      <stop offset=".95" stop-color="#fdfcfc"/>
+      <stop offset="1" stop-color="#fefefe"/>
+    </radialGradient>
+    <linearGradient id="jdm-checkout-glow">
+      <stop offset=".38" stop-color="#fefefe"/>
+      <stop offset="1" stop-color="#fcf4f5"/>
+    </linearGradient>
+    <g id="jdm-checkout-more" fill="#555">
+      <circle cx="-5" r=".73" opacity=".45"/><circle r="1.49"/><circle cx="5" r=".73" opacity=".45"/>
+    </g>
+    <g id="jdm-checkout-info" fill="#656565">
+      <circle r="4.7" fill="none" stroke="#656565" stroke-width=".7"/>
+      <circle cy="-2.15" r=".56"/><path d="M-.44-.9h.88v3.65h-.88z"/>
+    </g>
+    <pattern id="jdm-checkout-post" patternUnits="userSpaceOnUse" width="25.35" height="2" x="939.5" y="551.6">
+      <path fill="#f43f36" d="M0 2 2 0h6L6 2Z"/>
+      <path fill="#4689f7" d="M12.67 2l2-2h6l-2 2Z"/>
+    </pattern>
+  </defs>
+  <path fill="#fefefe" d="M944 470h13v19h-13zM1043 470h55v19h-55zM1188 519h7v17h-7zM939 550h257v4.6H939zM943 568h50v30h-50z"/>
+  <path fill="url(#jdm-checkout-glow)" d="M1181 578h14v9h-14z"/>
+  <path d="m953 473.95-5.6 5.6 5.6 5.6" fill="none" stroke="#333" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1070.2" y="483.8" font-size="12" font-weight="400" text-anchor="middle">填写订单</text>
+  <path d="m1191.25 523.6 2.5 4.25-2.5 4.25" fill="none" stroke="#282627" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="939.5" y="551.6" width="256.5" height="2" fill="url(#jdm-checkout-post)"/>
+  <text x="946" y="578.5" fill="#666" font-size="8.2" font-weight="400">支付方式</text>
+  <text x="946" y="593.1">在线支付</text>
+  <use href="#jdm-checkout-more" x="1188.8" y="582.45"/>
+
+  <path fill="#fefefe" d="M1011 645h187v66h-187zM1181 732h15v9h-15zM944 766h254v31H944zM943 820h130v18H943zM1011 845h187v45h-187z"/>
+  <path fill="url(#jdm-checkout-shadow)" d="M944 622h60v15h-60zM944 716h36v12h-36zM944 729h46v13h-46zM944 744h128v13H944z"/>
+  <path d="M946.9 625.3h2.5v5.8q0 2.2-2.9 2.2m4.8-2.2v-5.8h1.5q3.8 0 3.8 4t-3.8 4h-1.5" fill="none" stroke="#393739" stroke-width=".93" stroke-linecap="round"/>
+  <text x="960.6" y="633">京东自营</text>
+  <text x="1018.4" y="657.9" textLength="175.9" lengthAdjust="spacingAndGlyphs">浮生六记（汪涵推荐，全译本，畅销1...</text>
+  <text x="1016" y="672.1" font-size="8.1" font-weight="400" fill="#666">系列:浮生六记（全译本）</text>
+  <text x="1016" y="690.5" fill="#f52b1b" font-weight="600" font-size="9.4">¥<tspan font-size="13.2">18</tspan>.00</text>
+  <use href="#jdm-checkout-info" x="1058.3" y="686.6"/>
+  <text x="1195" y="688.7" text-anchor="end" font-weight="400" font-size="8.4" fill="#444">0.310kg×1</text>
+  <rect x="1015.9" y="696.9" width="69.1" height="10.4" rx="5.2" fill="#6477b4"/>
+  <text x="1050.45" y="704.6" font-size="6.7" text-anchor="middle" font-weight="400" fill="#fff" textLength="57.4" lengthAdjust="spacingAndGlyphs">支持7天无理由退货</text>
+
+  <text x="946" y="725.6" font-size="8.1" font-weight="400" fill="#755856">配送</text>
+  <text x="946" y="739.2">京东快递</text>
+  <use href="#jdm-checkout-more" x="1188.8" y="736.65"/>
+  <text x="946" y="754.1" font-weight="600">4月21日<tspan x="983.8" fill="#f53524" font-weight="500">[周六]</tspan><tspan x="1014.2" textLength="54.3" lengthAdjust="spacingAndGlyphs">09:00-15:00</tspan></text>
+  <text x="946" y="777.3">退换无忧<tspan x="989.8" fill="#ef3020" font-weight="500">¥0.50</tspan></text>
+  <use href="#jdm-checkout-info" x="1024.5" y="773.5"/>
+  <rect x="1162.1" y="771.9" width="32.4" height="15.5" rx="7.75" stroke-width=".8" stroke="#d6d6d6" fill="none"/>
+  <circle cx="1169.8" cy="779.65" r="5" fill="#d8d8d8"/>
+  <text x="946" y="790.45" font-weight="400" font-size="8" fill="#535353" textLength="203.4" lengthAdjust="spacingAndGlyphs">7天内退货，15天内换货，可享1次上门取件（不另收费）</text>
+
+  <path d="M947 828.8v3q0 1.5 1.5 1.5h6.2q1.5 0 1.5-1.5v-3m-4.6 4.5v-2.1m-5.25-4 .9-2.25q.2-.65 1-.65h6.75q.8 0 1 .65l.9 2.25q0 1.6-1.75 1.6t-1.75-1.65q0 1.65-1.75 1.65t-1.75-1.65q0 1.65-1.75 1.65t-1.65-1.6Z" stroke="#414141" stroke-width=".8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="960.6" y="832.6" textLength="86.6" lengthAdjust="spacingAndGlyphs">Genanx官方旗舰店</text>
+  <text x="1016" y="857.3" textLength="177.2" lengthAdjust="spacingAndGlyphs">GENANX闪电潮牌街头潮男短裤2018...</text>
+  <text x="1016" y="871.6" font-size="8" font-weight="400" fill="#666">颜色:黑色<tspan x="1057">尺码:M</tspan></text>
+  <text x="1016" y="889.95" fill="#f52b1b" font-weight="600" font-size="9.4">¥<tspan font-size="13.2">368</tspan>.00</text>
+  <use href="#jdm-checkout-info" x="1068.45" y="886.25"/>
+  <text x="1195" y="887.8" text-anchor="end" font-weight="400" font-size="8.4" fill="#444">×1</text>
+</g>
+  </g>
+  <use href="#jdm-left-orb" transform="translate(-11.7 70.4) scale(.582)"/>
+  <use href="#jdm-right-orb" transform="translate(.64 57.7) scale(.655)"/>
+</svg>
+</div>
+      </div>
+    </div>
+  </section>
+  <section id="reflection" aria-labelledby="reflection-title">
+    <div id="lottie" class="jd-pad">
+      <div class="shell jd-split">
+        <div>
+          <div class="jd-label">05　/　经验沉淀</div>
+          <h2 id="reflection-title">在京东APP内推广Lottie<br>并构建动态规范</h2>
+          <p>我把动效制作流程和双端参数整理成一套规范。设计师可以直接交付动画文件，iOS 和 Android 开发可以调用同一份文件，减少逐帧对照视频、手动还原动作的工作。</p>
+          <div class="jd-lottie-benefits">
+            <h3>Lottie的优势</h3>
+            <ol>
+              <li>提高工作效率，<wbr>减少研发侧的实现成本，<wbr>避免了研发侧<wbr>手动设置动效参数的繁多流程，<wbr>设计侧输出<wbr>JSON&nbsp;档，<wbr>研发可直接调用，<wbr>分分钟还原动效效果。</li>
+              <li>线上动效还原效果100%，<wbr>且同一个<wbr>JSON文件动效适用于各端平台。</li>
+              <li>同等复杂程度的动效，<wbr>内存占比小于GIF。</li>
+              <li>更新动画操作简单，<wbr>一键替换JSON文件即可。</li>
+            </ol>
+          </div>
+        </div>
+        <div class="jd-spec">
+          <figure><img src="jd/lottie-1.webp" width="1221" height="2336" loading="lazy" alt="Lottie 工作流程与关键参数"><figcaption>制作流程</figcaption></figure>
+          <figure><img src="jd/lottie-2.webp" width="1221" height="2168" loading="lazy" alt="Lottie 双端支持范围与案例"><figcaption>适用范围</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+<nav id="case-navigation" class="case-navigation case-navigation--dark" aria-label="更多案例">
+  <div class="shell">
+    <a rel="prev" href="case-vip-marketing.html"><span aria-hidden="true">←</span> 上一篇 <span class="case-navigation-title">88VIP<wbr>营销会场<wbr>工作流设计</span></a>
+    <a href="index.html#project-jd">返回全部作品 <span aria-hidden="true">↗</span></a>
+    <a rel="next" href="case-industry.html">下一篇 <span class="case-navigation-title">四个行业<wbr>商品表达<wbr>设计能力<wbr>构建</span> <span aria-hidden="true">→</span></a>
+  </div>
+</nav>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><span>刘丹 / DESIGN PORTFOLIO</span><span>微信&amp;手机号：13121582557</span><a href="#main">回到顶部</a></div></footer>
+</body>
+</html>
+

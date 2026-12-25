@@ -1,0 +1,212 @@
+/* Keep the directory at viewport scale, outside the zoomed homepage content. */
+.project-jump {
+  position: fixed;
+  z-index: 24;
+  right: max(24px, env(safe-area-inset-right));
+  --list-width: min(300px, calc(100vw - 36px));
+  --rest-inset: 26px;
+  --inset: max(var(--rest-inset), env(safe-area-inset-bottom));
+  bottom: var(--inset);
+  color: #f7f8f6;
+  font: 550 14px/1.4 var(--display);
+}
+.project-jump[data-start] {
+  --inset: max(var(--start-inset, var(--rest-inset)), env(safe-area-inset-bottom));
+}
+.project-jump-toggle,
+#project-jump-list {
+  border: 1px solid rgb(255 255 255 / .22);
+  background: rgb(19 21 23 / .93);
+  box-shadow: 0 6px 24px rgb(0 0 0 / .22);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+.project-jump-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 0 16px;
+  color: inherit;
+  font: 650 13px/1.4 var(--display);
+  border-radius: 30px;
+  cursor: pointer;
+}
+.project-jump-icon { color: var(--lime); }
+.project-jump-chevron { color: #c2c5c4; }
+.project-jump-toggle[aria-expanded="true"] { border-color: #ffffff70; }
+.project-jump-toggle[aria-expanded="true"] .project-jump-chevron { transform: rotate(180deg); }
+.project-jump-toggle:focus-visible { border-radius: 30px; outline: 2px solid var(--lime); outline-offset: 3px; }
+/* Bridge the gap so the pointer can travel from the trigger into the list. */
+.project-jump:has([aria-expanded="true"])::before {
+  content: ""; position: absolute; right: 0; bottom: 100%; width: var(--list-width); height: 12px;
+}
+#project-jump-list {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 10px);
+  width: var(--list-width);
+  max-height: calc(100vh - 112px);
+  max-height: calc(100dvh - var(--inset) - 100% - 18px - min(98px, 17dvh));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #707376 transparent;
+  border-radius: 18px;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  counter-reset: project;
+}
+#project-jump-list li { counter-increment: project; }
+#project-jump-list a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  padding: 8px 13px;
+  border-radius: 10px;
+  color: #eeefed;
+}
+#project-jump-list a::before {
+  content: counter(project, decimal-leading-zero);
+  color: #9da39f;
+  font: 500 12px/1 var(--display);
+  font-variant-numeric: tabular-nums;
+}
+#project-jump-list a[aria-current] { background: #caf44b16; color: var(--lime); }
+#project-jump-list a[aria-current]::before { color: inherit; }
+#project-jump-list a[aria-current]::after {
+  content: ""; margin-left: auto; width: 6px; height: 6px; border-radius: 50%; background: currentColor;
+}
+#project-jump-list a:focus-visible { outline: 2px solid var(--lime); outline-offset: -2px; }
+@media (hover:hover) {
+  .project-jump-toggle:hover { border-color: #ffffff70; }
+  #project-jump-list a:hover { background: #ffffff14; color: var(--lime); }
+  .project-jump:hover ~ .hero-pointer { opacity: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .project-jump { transition: bottom .2s ease; }
+  .project-jump-toggle, .project-jump-chevron { transition: border-color .18s, transform .18s; }
+  #project-jump-list:not([hidden]) { animation: show-projects .17s ease-out; }
+  @keyframes show-projects {
+    from { opacity: 0; transform: translateY(var(--enter-y, 6px)); }
+  }
+}
+/* Leave a clear lane for the floating control beside the existing actions. */
+@media (min-width: 601px) {
+  .home-page .hero-bottom-actions { margin-right: max(0px, calc(172px - (100vw - 100%) / 2)); }
+}
+@media (min-width: 801px) {
+  .home-page .closing-bottom .closing-action { margin-right: max(0px, calc(172px - (100vw - 100%) / 2)); }
+}
+@media (max-width: 740px) {
+  .project-jump { right: max(18px, env(safe-area-inset-right)); --rest-inset: 24px; }
+  .project-jump-toggle { padding: 0 12px; }
+  .home-page .hero-bottom-actions { margin-right: 124px; }
+}
+@media (min-width: 601px) and (max-width: 685px) {
+  .project-jump-chevron { display: none; }
+  .home-page .hero-bottom { gap: 12px; }
+  .home-page .hero-bottom-actions { margin-right: 104px; }
+  .home-page .hero-explore { padding-inline: 12px; gap: 16px; }
+}
+@media (max-width: 600px) {
+  .home-page .hero-bottom-actions { margin-right: 0; }
+  .project-jump-toggle { min-height: 44px; }
+  #project-jump-list { max-height: calc(100dvh - var(--inset) - 100% - 18px - 67px); }
+}
+@media (max-width: 360px) {
+  .project-jump-chevron { display: none; }
+  #project-jump-list a { gap: 9px; padding-inline: 9px; }
+}
+@media print {
+  .project-jump { display: none; }
+}
+
+/* Inside a fixed case header, open downwards and keep the trigger in its grid cell. */
+.site-header .project-jump {
+  --menu-gap: 26px;
+  --button-ink: #121315;
+  --button-fill: #f7f7f4;
+  --button-line: #ffffff59;
+  position: relative;
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+  order: 3;
+  flex: none;
+  inset: auto;
+  color: inherit;
+}
+.instant-page .site-header .project-jump {
+  --button-ink: #fff;
+  --button-fill: #141414;
+  --button-line: #0003;
+}
+.site-header .project-jump-toggle {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--button-line);
+  background: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  font: 600 13px/1.4 var(--display);
+  color: inherit;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+.site-header .project-jump-chevron { color: inherit; transform: rotate(180deg); }
+.site-header .project-jump-toggle[aria-expanded="true"] .project-jump-chevron { transform: none; }
+.site-header .project-jump-toggle:is(:focus-visible, [aria-expanded="true"]) {
+  color: var(--button-ink);
+  background: var(--button-fill);
+  border-color: transparent;
+}
+.instant-page .project-jump-icon,
+.site-header .project-jump-toggle:is(:focus-visible, [aria-expanded="true"]) .project-jump-icon { color: inherit; }
+@media (hover: hover) {
+  .site-header .project-jump-toggle:hover { color: var(--button-ink); background: var(--button-fill); border-color: transparent; }
+  .site-header .project-jump-toggle:hover .project-jump-icon { color: inherit; }
+}
+.instant-page .project-jump-toggle:focus-visible { outline-color: #141414; }
+.site-header .project-jump:has([aria-expanded="true"])::before {
+  bottom: auto;
+  top: 100%;
+  height: calc(var(--menu-gap) + 2px);
+}
+.site-header #project-jump-list {
+  /* The header already filters the backdrop, so keep page text out of the dropdown. */
+  background: #131517;
+  bottom: auto;
+  top: calc(100% + var(--menu-gap));
+  max-height: calc(100vh - 104px);
+  max-height: calc(100dvh - 104px - env(safe-area-inset-bottom));
+  --enter-y: -5px;
+}
+@media (max-width: 800px) {
+  .site-header .project-jump { --menu-gap: 22px; }
+  .site-header .header-inner:has(> .project-jump) { gap: 10px; }
+  .site-header .header-inner:has(> .project-jump) .main-nav a { padding-inline: 9px; }
+}
+@media (max-width: 600px) {
+  .site-header .project-jump { --menu-gap: 18px; }
+  .site-header .header-inner:has(> .project-jump) { display: grid; gap: 6px; }
+  .site-header .header-inner:has(> .project-jump) .main-nav a { padding-inline: 7px; }
+  .site-header .header-inner:has(> .project-jump) .brand { margin-left: 0; }
+  .site-header .project-jump-toggle { min-height: 38px; padding: 0 10px; gap: 6px; font-size: 12px; }
+  .site-header #project-jump-list { max-height: calc(100dvh - 84px - env(safe-area-inset-bottom)); }
+}
+@media (max-width: 400px) {
+  .site-header .header-inner:has(> .project-jump) { width: calc(100% - 20px); }
+}
+@media (max-width: 385px) {
+  .site-header .project-jump-toggle { padding-inline: 8px; }
+  .site-header .project-jump-chevron { display: none; }
+}
+@media (max-width: 300px) {
+  .site-header .header-inner:has(> .project-jump) .main-nav a { padding-inline: 5px; }
+  .site-header .header-inner:has(> .project-jump) .brand-signature { width: 54px; }
+}

@@ -1,0 +1,110 @@
+/* Selected-work card below the fixed case header. */
+.case-project-opening {
+  padding-top: calc(82px / var(--page-scale, 1));
+  background: #111214;
+  color: #f7f8f6;
+}
+@media (max-width:800px) { .case-project-opening { padding-top:72px; } }
+@media (max-width:600px) { .case-project-opening { padding-top:64px; } }
+/* The header on these cases includes a one-pixel bottom rule. */
+:is(.instant-page,.case-visual-page) .case-project-opening { border-top:1px solid transparent; }
+.case-project-opening .projects { padding:0; background:transparent; border:0; }
+.case-project-opening .projects .project-card {
+  display:block; width:100%; min-width:0; min-height:0;
+  margin:0; border:0; background:transparent;
+}
+/* Close the omitted caption row without rescaling the phones or the cover type. */
+:is(.travel-page,.levels-page) .case-project-opening .projects { overflow: hidden; }
+:is(.travel-page,.levels-page) .case-project-opening #selected-projects {
+  margin-block-start: calc(-.08 * var(--opening-height, 56.25vw) / var(--page-scale, 1));
+}
+@media (max-width: 600px) {
+  :is(.travel-page,.levels-page) .case-project-opening #selected-projects { margin-block-start: -7vw; }
+}
+.case-project-opening .project-art { max-height:none; overflow:hidden; }
+.case-project-opening .project-art h1 { text-wrap:wrap; }
+.case-project-opening #selected-projects .project-cta:focus-visible,
+.case-project-opening #selected-projects .award-jump:focus-visible {
+  outline:3px solid var(--lime); outline-offset:4px;
+}
+.case-project-opening #selected-projects .project-cta:focus-visible { border-radius:99px; }
+.case-project-opening #project-industry .eyeline { display:block; }
+.case-project-opening #project-industry .eyeline::before { content:none; }
+.case-project-opening #project-jd .jd-art { margin-top:0; }
+.case-project-opening #project-jd .jd-label { color:inherit; }
+@media print {
+  .case-project-opening { padding-top:0; print-color-adjust:exact; break-inside:avoid; }
+  .case-project-opening #selected-projects .project-cta { display:none; }
+}
+
+@media screen and (min-width: 1001px) and (orientation: landscape) and (pointer: fine) {
+  /* The header is unscaled. Match its shell width and minimum side margins. */
+  .case-project-opening {
+    --nav-width: 1216px;
+    --nav-gutter: 48px;
+    /* Leave room for the fixed header and chapter bar at typical laptop heights. */
+    --opening-height: clamp(490px, min(46vw, 100svh - 154px), 860px);
+  }
+  @media (max-width: 1100px) {
+    .case-project-opening { --nav-gutter: 28px; }
+  }
+  .rules-case-page .case-project-opening { --nav-width: 1440px; --nav-gutter: 48px; }
+  /* Keep the grid and phone artwork in frame on very wide, short windows. */
+  .case-project-opening #selected-projects {
+    max-width: calc(max(var(--nav-width) + 96px, 2.35 * var(--opening-height)) / var(--page-scale));
+    margin-inline: auto;
+  }
+  .case-project-opening #selected-projects .project-card > .project-art {
+    height: calc(var(--opening-height) / var(--page-scale));
+    aspect-ratio: auto;
+    container-type: size;
+    --copy-edge: max(var(--nav-gutter) / var(--page-scale),
+      (100cqw - var(--nav-width) / var(--page-scale)) / 2);
+    /* Derive type and spacing from the fitted 16:9 composition. */
+    --cover-unit: min(1cqw, 16cqh / 9, 15px);
+    --title-size: calc(5 * var(--cover-unit));
+    --label-size: max(12px, var(--cover-unit));
+    --summary-size: max(15px, 1.32 * var(--cover-unit));
+    --action-size: max(14px, 1.18 * var(--cover-unit));
+    --action-height: max(42px, 3.8 * var(--cover-unit));
+    --copy-floor: 6.6cqh;
+    --summary-gap: calc(1.4 * var(--cover-unit));
+    --label-gap: calc(1.1 * var(--cover-unit));
+    --action-gap: calc(1.7 * var(--cover-unit));
+  }
+  .case-project-opening #selected-projects .project-cta {
+    padding: max(6px, .75 * var(--cover-unit)) max(12px, 1.7 * var(--cover-unit));
+  }
+  .case-project-opening #selected-projects .mm-cover .award-jump {
+    left: 0; top: calc(100% + 1.8 * var(--cover-unit));
+  }
+  .case-project-opening #selected-projects .if-logo { width: calc(7.22 * var(--cover-unit)); }
+  .case-project-opening .case-visual-image { object-position: center top; }
+  .case-project-opening #selected-projects :is(.level-tierline, .travel-cover-footer) {
+    font-size: max(11px, .92 * var(--cover-unit));
+  }
+  .case-project-opening #selected-projects .phone-pair {
+    width: min(100%, 1600cqh / 9);
+    margin-inline: auto;
+  }
+  .case-project-opening #project-jd .jd-cover .jd-art {
+    width: min(100%, 82cqh);
+    justify-self: center;
+  }
+  .case-project-opening #selected-projects .jd-cover .jd-copy { max-width: calc(39 * var(--cover-unit)); }
+  /* Keep the five campaign phones evenly spaced around the center device. */
+  .case-project-opening #selected-projects .kitchen-lineup .kitchen-phone {
+    --spread: min(1cqw, 2cqh);
+    width: calc(19.12 * var(--spread));
+    padding: calc(.86 * var(--spread));
+  }
+  .case-project-opening #selected-projects .kitchen-lineup .kitchen-center {
+    left: calc(50% - 11.27 * var(--spread));
+    width: calc(22.54 * var(--spread));
+    padding: var(--spread);
+  }
+  .case-project-opening .kitchen-inner-left { left: calc(50% - 33.64 * var(--spread)); }
+  .case-project-opening .kitchen-inner-right { right: calc(50% - 33.64 * var(--spread)); }
+  .case-project-opening .kitchen-outer-left { left: calc(50% - 56.05 * var(--spread)); }
+  .case-project-opening .kitchen-outer-right { right: calc(50% - 56.05 * var(--spread)); }
+}

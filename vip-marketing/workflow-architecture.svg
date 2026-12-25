@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1230" viewBox="0 0 1920 1230" role="img" aria-labelledby="title desc">
+<title id="title">全品类商品场景：设计架构图</title><desc id="desc">17个节点与16条连接。先识别主体，再通过两级条件判断分为人物、原图保真和普通单品三条路径。人物与复杂商品直接参考原图；普通单品先统一构图，再生成场景、取色并处理渐变。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10" fill="none" stroke="#728477" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;fill:#20372b}.title{font-size:38px;font-weight:650}.small{font-size:21px;fill:#5c6e62}.label{font-size:22px;font-weight:650;letter-spacing:1px}.node-title{font-size:27px;font-weight:600}.node-small{font-size:21px;fill:#5c6e62}.edge{fill:none;stroke:#728477;stroke-width:2.5;marker-end:url(#arrow)}.node{fill:#fff;stroke:#a9b9a9;stroke-width:2}.route{fill:#edf2eb;stroke:#d2ddd0;stroke-width:1.5}.output{fill:#dff0c7;stroke:#a1b77f;stroke-width:2}</style>
+<rect width="1920" height="1230" rx="24" fill="#f5f7f2"/>
+<text x="60" y="64" class="label">输入与路由</text>
+<text x="470" y="90" class="title">设计三条生成路径，自动识别输出结果图</text>
+<text x="470" y="140" class="small">每次按识别结果进入一条路径；场景策划以可见商品证据和用户诉求为依据。</text>
+<rect class="route" x="440" y="340" width="1400" height="240" rx="18"/>
+<rect class="route" x="440" y="650" width="1400" height="240" rx="18"/>
+<rect class="route" x="440" y="960" width="1400" height="240" rx="18"/>
+<text x="470" y="385" class="label">人物路径</text><text x="470" y="418" class="small">保护同一人物的脸、姿态、衣着与商品使用关系</text>
+<text x="470" y="695" class="label">原图保真路径</text><text x="470" y="728" class="small">保护实物数量、组合结构</text>
+<text x="470" y="1005" class="label">普通单品路径</text>
+
+<g data-node-id="1778313138271"><rect class="node" x="60" y="120" width="300" height="110" rx="12"/>
+<text x="210.0" y="163" text-anchor="middle" class="node-title" style="font-size:27px">商品图与场景诉求</text>
+<text x="210.0" y="208" text-anchor="middle" class="node-small">图像必填 · 文字可选</text>
+</g>
+<g data-node-id="17949009378690"><rect class="node" x="60" y="285" width="300" height="110" rx="12"/>
+<text x="210.0" y="349" text-anchor="middle" class="node-title" style="font-size:27px">主体形态识别</text>
+</g>
+<g data-node-id="1794901016899"><path d="M210 448 L320 512 L210 576 L100 512Z" fill="#e2eccf" stroke="#94a778" stroke-width="2"/><text x="210" y="505" text-anchor="middle" class="node-title" style="font-size:25px">人物</text><text x="210" y="536" text-anchor="middle" class="small">PERSON</text></g>
+<g data-node-id="1794902238483"><path d="M210 758 L320 822 L210 886 L100 822Z" fill="#e2eccf" stroke="#94a778" stroke-width="2"/><text x="210" y="815" text-anchor="middle" class="node-title" style="font-size:25px">商品图</text><text x="210" y="846" text-anchor="middle" class="small">DIRECT</text></g>
+<g data-node-id="17949010522200"><rect class="node" x="470" y="450" width="370" height="108" rx="12"/>
+<text x="655.0" y="493" text-anchor="middle" class="node-title" style="font-size:27px">人物场景策划</text>
+<text x="655.0" y="536" text-anchor="middle" class="node-small">使用情境与人物关系</text>
+</g>
+<g data-node-id="17949011776220"><rect class="node" x="950" y="450" width="370" height="108" rx="12"/>
+<text x="1135.0" y="493" text-anchor="middle" class="node-title" style="font-size:27px">人物原图场景合成</text>
+<text x="1135.0" y="536" text-anchor="middle" class="node-small">直接参考原始人物商品照</text>
+</g>
+<g data-node-id="1794901237434"><rect class="output" x="1430" y="450" width="370" height="108" rx="12"/>
+<text x="1615.0" y="493" text-anchor="middle" class="node-title" style="font-size:27px">人物路径输出</text>
+<text x="1615.0" y="536" text-anchor="middle" class="node-small">图像预览 · URL · 提示词</text>
+</g>
+<g data-node-id="17949023134470"><rect class="node" x="470" y="760" width="370" height="108" rx="12"/>
+<text x="655.0" y="803" text-anchor="middle" class="node-title" style="font-size:27px">原图保真场景策划</text>
+<text x="655.0" y="846" text-anchor="middle" class="node-small">件数、结构、标识与承托</text>
+</g>
+<g data-node-id="17949024021130"><rect class="node" x="950" y="760" width="370" height="108" rx="12"/>
+<text x="1135.0" y="803" text-anchor="middle" class="node-title" style="font-size:27px">原图保真场景合成</text>
+<text x="1135.0" y="846" text-anchor="middle" class="node-small">直接参考原始商品图</text>
+</g>
+<g data-node-id="1794902473466"><rect class="output" x="1430" y="760" width="370" height="108" rx="12"/>
+<text x="1615.0" y="803" text-anchor="middle" class="node-title" style="font-size:27px">保真路径输出</text>
+<text x="1615.0" y="846" text-anchor="middle" class="node-small">图像预览 · URL · 提示词</text>
+</g>
+<g data-node-id="1780370449155"><rect class="node" x="470" y="1040" width="170" height="138" rx="12"/>
+<text x="555.0" y="1080" text-anchor="middle" class="node-title" style="font-size:23px">白底商品</text>
+<text x="555.0" y="1111" text-anchor="middle" class="node-title" style="font-size:23px">归一化</text>
+<text x="555.0" y="1156" text-anchor="middle" class="node-small">1125 × 560</text>
+</g>
+<g data-node-id="1782962508001"><rect class="node" x="664" y="1040" width="170" height="138" rx="12"/>
+<text x="749.0" y="1080" text-anchor="middle" class="node-title" style="font-size:23px">统一画布</text>
+<text x="749.0" y="1111" text-anchor="middle" class="node-title" style="font-size:23px">与留白</text>
+<text x="749.0" y="1156" text-anchor="middle" class="node-small">1125 × 1180</text>
+</g>
+<g data-node-id="1780303861740"><rect class="node" x="858" y="1040" width="170" height="138" rx="12"/>
+<text x="943.0" y="1080" text-anchor="middle" class="node-title" style="font-size:23px">商品场景</text>
+<text x="943.0" y="1111" text-anchor="middle" class="node-title" style="font-size:23px">策划</text>
+<text x="943.0" y="1156" text-anchor="middle" class="node-small">图像证据与诉求</text>
+</g>
+<g data-node-id="1780303848498"><rect class="node" x="1052" y="1040" width="170" height="138" rx="12"/>
+<text x="1137.0" y="1080" text-anchor="middle" class="node-title" style="font-size:23px">商品场景</text>
+<text x="1137.0" y="1111" text-anchor="middle" class="node-title" style="font-size:23px">生成</text>
+<text x="1137.0" y="1156" text-anchor="middle" class="node-small">保留输入画布</text>
+</g>
+<g data-node-id="1780474553810"><rect class="node" x="1246" y="1040" width="170" height="138" rx="12"/>
+<text x="1331.0" y="1080" text-anchor="middle" class="node-title" style="font-size:23px">指定点</text>
+<text x="1331.0" y="1111" text-anchor="middle" class="node-title" style="font-size:23px">取色</text>
+<text x="1331.0" y="1156" text-anchor="middle" class="node-small">左上角取色</text>
+</g>
+<g data-node-id="1780477585418"><rect class="node" x="1440" y="1040" width="170" height="138" rx="12"/>
+<text x="1525.0" y="1080" text-anchor="middle" class="node-title" style="font-size:23px">顶部渐变</text>
+<text x="1525.0" y="1111" text-anchor="middle" class="node-title" style="font-size:23px">处理</text>
+<text x="1525.0" y="1156" text-anchor="middle" class="node-small">10%—45%</text>
+</g>
+<g data-node-id="1780472824386"><rect class="output" x="1634" y="1040" width="170" height="138" rx="12"/>
+<text x="1719.0" y="1080" text-anchor="middle" class="node-title" style="font-size:23px">单品路径</text>
+<text x="1719.0" y="1111" text-anchor="middle" class="node-title" style="font-size:23px">输出</text>
+<text x="1719.0" y="1156" text-anchor="middle" class="node-small">图像 / 色号 / 词</text>
+</g>
+<path class="edge" data-source="1778313138271" data-target="17949009378690" d="M210 230 V285"/>
+<path class="edge" data-source="17949009378690" data-target="1794901016899" d="M210 395 V448"/>
+<path class="edge" data-source="1794901016899" data-target="17949010522200" d="M320 512 H430 V504 H470"/>
+<path class="edge" data-source="1794901016899" data-target="1794902238483" d="M210 576 V758"/>
+<path class="edge" data-source="17949010522200" data-target="17949011776220" d="M840 504 H950"/>
+<path class="edge" data-source="17949011776220" data-target="1794901237434" d="M1320 504 H1430"/>
+<path class="edge" data-source="1794902238483" data-target="17949023134470" d="M320 822 H430 V814 H470"/>
+<path class="edge" data-source="1794902238483" data-target="1780370449155" d="M210 886 V1109 H470"/>
+<path class="edge" data-source="17949023134470" data-target="17949024021130" d="M840 814 H950"/>
+<path class="edge" data-source="17949024021130" data-target="1794902473466" d="M1320 814 H1430"/>
+<path class="edge" data-source="1780370449155" data-target="1782962508001" d="M640 1109 H664"/>
+<path class="edge" data-source="1782962508001" data-target="1780303861740" d="M834 1109 H858"/>
+<path class="edge" data-source="1780303861740" data-target="1780303848498" d="M1028 1109 H1052"/>
+<path class="edge" data-source="1780303848498" data-target="1780474553810" d="M1222 1109 H1246"/>
+<path class="edge" data-source="1780474553810" data-target="1780477585418" d="M1416 1109 H1440"/>
+<path class="edge" data-source="1780477585418" data-target="1780472824386" d="M1610 1109 H1634"/>
+<text x="370" y="492" class="small">是</text><text x="230" y="660" class="small">否</text><text x="370" y="802" class="small">是</text><text x="230" y="950" class="small">否</text>
+</svg>
