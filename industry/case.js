@@ -20,7 +20,7 @@
       if (visible && !document.hidden) userPaused = true;
     });
     movie.addEventListener('play', () => { userPaused = false; });
-    if (location.protocol.startsWith('http')) {
+    if (location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
       const file = movie.src;
       movie.removeAttribute('src');
       new IntersectionObserver(async ([entry], observer) => {
