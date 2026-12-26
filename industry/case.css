@@ -260,7 +260,7 @@
 }
 .logo-guide{background:#f3f0e9}
 .guide-dark{background:#281e12}
-.guide-panel{background-image:url(baby/guideline.png);background-repeat:no-repeat}
+.guide-panel{background-image:url("../assets/media/industry/baby/guideline.9fb92175f62d.webp");background-repeat:no-repeat}
 /* The paired diagrams reuse the sheet at the same scale with aligned headings. */
 .guide-pair{display:grid;grid-template-columns:1fr 1fr;width:min(90%,1600px);margin:auto}
 .guide-anatomy{outline:1px solid #d7cdbc;outline-offset:-1px}

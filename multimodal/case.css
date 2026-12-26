@@ -332,12 +332,12 @@
 }
 .coverage-direction {
   left:6.3%; top:27.5%; width:50%; padding-left:.65cqw;
-  background:url("design-coverage.png") 24.18% 28.84% / 240% auto no-repeat;
+  background:url("../assets/media/multimodal/design-coverage.371cd059ea4b.webp") 24.18% 28.84% / 240% auto no-repeat;
   clip-path:inset(0 0 0 26%);
 }
 .coverage-supply {
   left:53.35%; top:33.63%; width:30.5%; padding-left:.84cqw;
-  background:url("design-coverage.png") 70.13% 41.26% / 393.44% 3250% no-repeat;
+  background:url("../assets/media/multimodal/design-coverage.371cd059ea4b.webp") 70.13% 41.26% / 393.44% 3250% no-repeat;
 }
 .coverage-summary {
   position:absolute; left:4.95%; top:69.8%; width:90.75%; height:14.85%;

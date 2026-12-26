@@ -273,10 +273,10 @@
 }
 .kitchen-picks > span::before {
   content: ""; position: absolute; inset: 11% 2.5% 11% 44.5%; border-radius: .8cqw;
-  background: url("vip-marketing/screens/kitchen-01.webp") 51% 24.95% / 168% auto no-repeat;
+  background: url("assets/media/vip-marketing/screens/kitchen-01.885bb4770136.webp") 51% 24.95% / 168% auto no-repeat;
 }
 .kitchen-picks > span + span::before {
-  background-image: url("vip-marketing/screens/kitchen-02.webp"); background-position: 50% 24.5%;
+  background-image: url("assets/media/vip-marketing/screens/kitchen-02.37b901c5653e.webp"); background-position: 50% 24.5%;
 }
 .kitchen-picks > span::after {
   content: "去看看"; display: block; width: 18cqw; margin-top: 2.4cqw; border-radius: 1cqw;
